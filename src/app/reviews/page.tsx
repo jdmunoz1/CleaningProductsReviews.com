@@ -7,6 +7,7 @@ import { PageTitle, CardLink } from "@/components/Page";
 export const metadata: Metadata = {
   title: "All Product Reviews",
   description: "Every cleaning product review on CleaningProductsReviews.com — vacuums, carpet cleaners, kitchen spray, pet enzyme and eco-friendly cleaning.",
+  alternates: { canonical: "/reviews" },
 };
 
 export default function ReviewsIndexPage() {

@@ -6,6 +6,7 @@ import { PageTitle, CardLink } from "@/components/Page";
 export const metadata: Metadata = {
   title: "Brand Hubs",
   description: "Every brand we cover, with everything we've published about their cleaning products in one place.",
+  alternates: { canonical: "/brands" },
 };
 
 export default function BrandsIndexPage() {

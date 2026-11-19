@@ -14,6 +14,6 @@ export function LegalPage({ title, lede, children }: { title: string; lede?: str
   );
 }
 
-export function legalMetadata(title: string, description: string): Metadata {
-  return { title, description };
+export function legalMetadata(title: string, description: string, canonical: string): Metadata {
+  return { title, description, alternates: { canonical } };
 }

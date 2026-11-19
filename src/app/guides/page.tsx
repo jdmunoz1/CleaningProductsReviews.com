@@ -6,6 +6,7 @@ import { PageTitle, CardLink } from "@/components/Page";
 export const metadata: Metadata = {
   title: "Buying Guides",
   description: "Practical, research-based buying guides for cleaning — how to choose a vacuum, deep-clean carpet safely, care for stainless steel, and more.",
+  alternates: { canonical: "/guides" },
 };
 
 export default function GuidesIndexPage() {

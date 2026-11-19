@@ -6,6 +6,7 @@ import { PageTitle, CardLink } from "@/components/Page";
 export const metadata: Metadata = {
   title: "Best-Of Lists",
   description: "Research-based best lists for cleaning products — the best cordless vacuums, carpet cleaners, steam mops, eco cleaning and more.",
+  alternates: { canonical: "/best" },
 };
 
 export default function BestIndexPage() {

@@ -8,6 +8,7 @@ import { categories } from "@/content/categories";
 export const metadata: Metadata = {
   title: "Sitemap",
   description: "The complete page index for CleaningProductsReviews.com.",
+  alternates: { canonical: "/sitemap" },
 };
 
 const GROUP_LABEL: Record<string, string> = {

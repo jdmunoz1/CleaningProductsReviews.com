@@ -5,6 +5,7 @@ import { searchIndexEntries } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "Search",
   description: "Search CleaningProductsReviews.com reviews, best lists, guides, comparisons, brands and categories.",
+  alternates: { canonical: "/search" },
 };
 
 export default function SearchPage() {

@@ -4,6 +4,7 @@ import { LegalPage, legalMetadata } from "@/components/LegalPage";
 export const metadata: Metadata = legalMetadata(
   "Editorial Policy",
   "The rules that govern what we publish — independence, honesty and traceable claims.",
+  "/editorial-policy",
 );
 
 export default function EditorialPolicyPage() {

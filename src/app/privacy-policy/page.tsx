@@ -5,6 +5,7 @@ import { site } from "@/content/site";
 export const metadata: Metadata = legalMetadata(
   "Privacy Policy",
   "How CleaningProductsReviews.com handles data — we keep the analysis, discard the personal identifiers.",
+  "/privacy-policy",
 );
 
 export default function PrivacyPage() {

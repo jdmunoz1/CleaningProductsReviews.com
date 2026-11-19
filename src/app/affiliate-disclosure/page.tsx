@@ -4,6 +4,7 @@ import { LegalPage, legalMetadata } from "@/components/LegalPage";
 export const metadata: Metadata = legalMetadata(
   "Affiliate Disclosure",
   "CleaningProductsReviews.com participates in affiliate programs. We are transparent about how links work and that we may earn from qualifying purchases.",
+  "/affiliate-disclosure",
 );
 
 export default function AffiliateDisclosurePage() {

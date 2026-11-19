@@ -4,6 +4,7 @@ import { LegalPage, legalMetadata } from "@/components/LegalPage";
 export const metadata: Metadata = legalMetadata(
   "Contact",
   "Get in touch with CleaningProductsReviews.com for corrections, feedback or business enquiries.",
+  "/contact",
 );
 
 export default function ContactPage() {

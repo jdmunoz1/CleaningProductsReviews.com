@@ -4,6 +4,7 @@ import { LegalPage, legalMetadata } from "@/components/LegalPage";
 export const metadata: Metadata = legalMetadata(
   "Terms of Use",
   "The terms that apply when you use CleaningProductsReviews.com.",
+  "/terms",
 );
 
 export default function TermsPage() {

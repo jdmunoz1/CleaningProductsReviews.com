@@ -6,6 +6,7 @@ import { PageTitle, CardLink } from "@/components/Page";
 export const metadata: Metadata = {
   title: "All Categories",
   description: "Browse every cleaning product category we review — vacuums, carpet, kitchen, bathroom, pet, eco, laundry and specialist.",
+  alternates: { canonical: "/categories" },
 };
 
 export default function CategoriesIndexPage() {

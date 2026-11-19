@@ -4,6 +4,7 @@ import { LegalPage, legalMetadata } from "@/components/LegalPage";
 export const metadata: Metadata = legalMetadata(
   "Review Methodology",
   "How we assess cleaning products — the research-based method behind every recommendation.",
+  "/review-methodology",
 );
 
 export default function ReviewMethodologyPage() {

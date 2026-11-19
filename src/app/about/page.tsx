@@ -4,6 +4,7 @@ import { site } from "@/content/site";
 export const metadata: Metadata = {
   title: "About",
   description: "Who we are and how CleaningProductsReviews.com approaches independent, research-based reviews.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

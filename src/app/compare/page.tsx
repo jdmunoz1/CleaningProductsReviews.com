@@ -6,6 +6,7 @@ import { PageTitle, CardLink } from "@/components/Page";
 export const metadata: Metadata = {
   title: "Head-to-Head Comparisons",
   description: "Direct vs comparisons of the popular cleaning machines and chemistry — what actually differs, and who should buy which.",
+  alternates: { canonical: "/compare" },
 };
 
 export default function CompareIndexPage() {
