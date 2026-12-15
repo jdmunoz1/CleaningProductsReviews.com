@@ -162,6 +162,11 @@ export interface Brand {
   body: Block[];
   /** Product slugs from this brand in the catalog. */
   products: string[];
+  /**
+   * Set only when the page carries original guidance beyond its single review
+   * (usage, safety and surface advice). Makes a single-product brand indexable.
+   */
+  standalone?: boolean;
   updated: string;
 }
 

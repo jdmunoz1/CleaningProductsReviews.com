@@ -64,7 +64,7 @@ export function productName(slug: string): string {
 export function brandIsIndexable(slug: string): boolean {
   const brand = getBrand(slug);
   if (!brand) return false;
-  if (brand.products.length > 1) return true;
+  if (brand.standalone || brand.products.length > 1) return true;
   const owned = new Set(brand.products);
   return (
     bestLists.some((l) => l.picks.some((p) => owned.has(p.productSlug))) ||

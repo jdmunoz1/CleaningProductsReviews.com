@@ -852,11 +852,11 @@ export const products: Product[] = [
     "Mainstream fabric refresher pricing — check the current bundle deal.",
   ),
   p("simple-solution-stain-and-odor", "Simple Solution Stain & Odor Remover", "Simple Solution", "pet-urine-removers",
-    "Enzyme-driven pet stain and odour treatment with a built-in scoop spear for deep saturation.",
+    "Bacteria-and-enzyme pet stain and odour spray for carpets, upholstery and other water-safe surfaces.",
     "enzymatic pet cleaner",
     [
       "Enzyme formula breaks down urine residue at its source",
-      "Built-in scoop spear opens carpet pile for deeper reach",
+      "Live bacteria and enzymes keep working while the area dries",
       "Targets carpets, upholstery and fabric surfaces",
       "Budget-friendly alternative to premium enzyme brands",
       "Long-standing pet-cleaner brand with wide retail presence",

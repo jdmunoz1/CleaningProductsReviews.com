@@ -11,7 +11,7 @@ const HEADERS = {
   best: `import type { BestList, Block } from "./types";\nconst P = (text: string): Block => ({ type: "p", text });\nexport const bestLists: BestList[] = [\n`,
   comparisons: `import type { Comparison, Block } from "./types";\nconst P = (text: string): Block => ({ type: "p", text });\nexport const comparisons: Comparison[] = [\n`,
   guides: `import type { Guide, Block } from "./types";\nconst P = (text: string): Block => ({ type: "p", text });\nconst UL = (items: string[]): Block => ({ type: "ul", items });\nconst H2 = (text: string): Block => ({ type: "h2", text });\nexport const guides: Guide[] = [\n`,
-  brands: `import type { Brand, Block } from "./types";\nconst P = (text: string): Block => ({ type: "p", text });\nexport const brands: Brand[] = [\n`,
+  brands: `import type { Brand, Block } from "./types";\nconst P = (text: string): Block => ({ type: "p", text });\nconst UL = (items: string[]): Block => ({ type: "ul", items });\nconst H2 = (text: string): Block => ({ type: "h2", text });\nconst callout = (tone: "tip" | "warn" | "info" | "research", title: string, text: string): Block => ({ type: "callout", tone, title, text });\nexport const brands: Brand[] = [\n`,
 };
 
 const RECORD_HEADERS = {
