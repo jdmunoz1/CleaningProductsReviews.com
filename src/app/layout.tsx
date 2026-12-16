@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header, Footer } from "@/components/Site";
 import { site } from "@/content/site";
 import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import Script from "next/script";
 
 /* Archivo carries the label caps (its width axis gives the narrow print); Source Sans 3 is the reading face. */
 const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-archivo", display: "swap" });
@@ -40,6 +41,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${archivo.variable} ${source.variable}`}>
       <body className="flex min-h-dvh flex-col">
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-X77MF3KS0W" strategy="afterInteractive" />
+        <Script id="ga4-init" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X77MF3KS0W');`}</Script>
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
