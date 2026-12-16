@@ -155,7 +155,7 @@
     {
       productSlug: "sun-joe-spx3000",
       tag: "Best value",
-      blurb: [P("The SPX3000 is the value classic: respectable PSI and flow, two detergent tanks and simple nozzles at an entry price that gets homeowners started. It's the machine to test whether you even want to become a pressure-washing household.")],
+      blurb: [P("The SPX3000 is the value classic: up to 2,030 PSI listed max, two onboard detergent tanks and five quick-connect tips at an entry price. Flow is listed at 1.76 or 1.2 GPM depending on the version, so check the box.")],
       pros: ["Strong value", "Two detergent tanks", "Easy to move", "Good for cars & patios"],
       cons: ["Mid build longevity", "Not the quietest", "Entry-class accessories"],
     },

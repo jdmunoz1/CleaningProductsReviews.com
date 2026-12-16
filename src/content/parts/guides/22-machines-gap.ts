@@ -43,7 +43,7 @@
       P("A quick dry pass — broom, or a sweeper like the Swiffer with a dry cloth — lifts hair and dust so the wet pass actually cleans instead of redistributing grit. Sweep first, then mop."),
       { type: "product", slug: "swiffer-sweeper" },
       { type: "h2", text: "Match the mop to the floor" },
-      P("Spin mops like the O-Cedar EasyWring suit sealed hard floors with controlled water and a no-touch wring. Twist-and-lock cotton like the Libman Wonder Mop covers big kitchens and garages with just a squeeze. A spray mop like the Bona Premium Spray Mop delivers the cleaner as you go — ideal for the daily hardwood shine loop. Steam is a separate family for sealed tile. Never soak unsealed wood."),
+      P("Spin mops like the O-Cedar EasyWring suit sealed hard floors with controlled water and a no-touch wring. A wring-in-place microfiber mop like the Libman Wonder Mop skips the separate wringer and has a machine-washable head. A spray mop like the Bona Premium Spray Mop delivers the cleaner as you go — ideal for the daily hardwood shine loop. Steam is a separate family for sealed tile. Never soak unsealed wood."),
       { type: "product", slug: "o-cel-o-spin-mop" },
       { type: "product", slug: "libman-wonder-mop" },
       { type: "product", slug: "bona-premium-spray-mop" },

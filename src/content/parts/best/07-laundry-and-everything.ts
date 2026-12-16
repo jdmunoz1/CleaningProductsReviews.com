@@ -126,8 +126,8 @@
     {
       productSlug: "libman-broom",
       tag: "Best budget corner sweeper",
-      blurb: [P("Libman's angle broom is the budget workhorse — corner-reaching bristles, an integrated dust pan that travels with the broom, and comfortable grip for the daily sweep. Sweeps like you upgraded, prices like you didn't.")],
-      pros: ["Corner-reaching angle", "Integrated dust pan", "Budget-friendly", "Sturdy build"],
+      blurb: [P("Libman's Precision Angle broom is the budget workhorse: an 11 inch angled head with flagged recycled-PET fibers, a steel handle, and a dustpan that snaps onto the handle for storage.")],
+      pros: ["Corner-reaching angle", "Dustpan clips onto handle", "Budget-friendly", "Steel handle"],
       cons: ["Not a deep cleaner", "Basic features"],
     },
   ],

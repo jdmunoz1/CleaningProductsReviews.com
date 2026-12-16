@@ -473,7 +473,7 @@ export const bestLists: BestList[] = [
     {
       productSlug: "sun-joe-spx3000",
       tag: "Best value",
-      blurb: [P("The SPX3000 is the value classic: respectable PSI and flow, two detergent tanks and simple nozzles at an entry price that gets homeowners started. It's the machine to test whether you even want to become a pressure-washing household.")],
+      blurb: [P("The SPX3000 is the value classic: up to 2,030 PSI listed max, two onboard detergent tanks and five quick-connect tips at an entry price. Flow is listed at 1.76 or 1.2 GPM depending on the version, so check the box.")],
       pros: ["Strong value", "Two detergent tanks", "Easy to move", "Good for cars & patios"],
       cons: ["Mid build longevity", "Not the quietest", "Entry-class accessories"],
     },
@@ -590,7 +590,7 @@ export const bestLists: BestList[] = [
   methodology: [P("We evaluated top kitchen spray-cleaner and paste products on grease cutting, surface range and value, from manufacturer documentation and owner feedback. Our team did not lab-test these products.")],
   faqs: [
     { q: "Can one spray handle the whole kitchen?", a: "A good multi-surface spray handles countertops and most stovetop splatter; keep a paste cleaner for restoration work and a dishwasher for dishes." },
-    { q: "Is Bar Keepers Friend safe on granite?", a: "No — its acid formula can etch natural stone. Use it on stainless, porcelain, ceramic and chrome instead." },
+    { q: "Is Bar Keepers Friend safe on granite?", a: "No. Its label lists granite and marble as surfaces to avoid. Use it on stainless, porcelain, ceramic and chrome instead." },
     { q: "How often should I spray down my kitchen?", a: "Daily after cooking and a weekly deep clean keeps grease from setting." },
   ],
 },
@@ -615,9 +615,9 @@ export const bestLists: BestList[] = [
     {
       productSlug: "bar-keepers-friend",
       tag: "Best for restoration",
-      blurb: [P("When water spots have permanently dulled the alloy, Bar Keepers Friend's oxalic acid is the one that restores the mirror — it removes the corrosion layer, not just the smudge. Use occasionally as the polish; it's the deepest non-scratch fix available.")],
-      pros: ["Removes water-spot etching", "Restores shine to dull metal", "Cheap per use", "Proven formula"],
-      cons: ["Acid — avoid on stone", "Needs effort", "Not the daily wipe"],
+      blurb: [P("When water spots and rust stains won't wipe off, Bar Keepers Friend's oxalic acid lifts them. It also contains a mild abrasive, so use light pressure, rub with the grain and rinse within a minute. Keep it for occasional stain removal, not the daily wipe.")],
+      pros: ["Lifts water spots and rust stains", "Brightens dull metal", "Cheap per use", "Proven formula"],
+      cons: ["Acid, so keep off stone", "Mild abrasive, go with the grain", "Not the daily wipe"],
     },
   ],
   buyingGuide: [
@@ -629,7 +629,7 @@ export const bestLists: BestList[] = [
   faqs: [
     { q: "What causes water spots on stainless?", a: "Tap water minerals evaporate and leave spots. A paste with oxalic acid removes the residue — wipes just disguise it." },
     { q: "Are wipes or spray better?", a: "Wipes are most convenient for grabbing mid-kitchen run; sprays give control for big flat panels." },
-    { q: "Is Bar Keepers Friend safe on stainless?", a: "Yes, it's one of the most trusted formulas — just not on marble/stone where acid etches." },
+    { q: "Is Bar Keepers Friend safe on stainless?", a: "Yes, with light pressure along the grain and a rinse within a minute. Skip it on fingerprint-resistant coated stainless." },
   ],
 },
 {
@@ -653,7 +653,7 @@ export const bestLists: BestList[] = [
     {
       productSlug: "bar-keepers-friend",
       tag: "Best for tile & glass restoration",
-      blurb: [P("When months of film need lifting, Bar Keepers Friend's oxalic paste restores ceramic, porcelain and glass shower surfaces — the cleanup that follows the daily prevention habit.")],
+      blurb: [P("When months of mineral film need lifting, Bar Keepers Friend's oxalic paste works on ceramic tile, porcelain, glass doors and fiberglass (with light pressure). Mirrors and natural stone are on its do-not-use list.")],
       pros: ["Lifts mineral & soap film", "Restores surfaces", "Very cheap", "Trusted formula"],
       cons: ["Acid on stone risk", "Requires scrubbing", "Not a daily spray"],
     },
@@ -1164,8 +1164,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "libman-broom",
       tag: "Best budget corner sweeper",
-      blurb: [P("Libman's angle broom is the budget workhorse — corner-reaching bristles, an integrated dust pan that travels with the broom, and comfortable grip for the daily sweep. Sweeps like you upgraded, prices like you didn't.")],
-      pros: ["Corner-reaching angle", "Integrated dust pan", "Budget-friendly", "Sturdy build"],
+      blurb: [P("Libman's Precision Angle broom is the budget workhorse: an 11 inch angled head with flagged recycled-PET fibers, a steel handle, and a dustpan that snaps onto the handle for storage.")],
+      pros: ["Corner-reaching angle", "Dustpan clips onto handle", "Budget-friendly", "Steel handle"],
       cons: ["Not a deep cleaner", "Basic features"],
     },
   ],

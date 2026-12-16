@@ -15,7 +15,7 @@
     { type: "product", slug: "libman-broom" },
     { type: "product", slug: "oxo-good-grips-broom" },
     { type: "h2", text: "Collect, don't chase" },
-    P("Work debris into one pile, then use the dust pan edge-on and pull the pile into it — pushing debris INTO the pan just shoves it under. A pan with a spring hinge stays flush to the floor, eliminating the dust line."),
+    P("Work debris into one pile, then use the dust pan edge-on and pull the pile into it — pushing debris INTO the pan just shoves it under. A pan with a flexible rubber lip sits tight to the floor, so less dust is left in a line."),
     { type: "h2", text: "Care for the bristles" },
     P("Shake out the broom after each sweep and store head-up on the handle. If the bristles clump, a quick warm-water rinse and reshape restores them."),
     { type: "callout", tone: "tip", title: "Broom or vacuum?", text: "For daily quick pickups on hard floors a broom is faster and whispers; for pet hair and deep debris, run the vacuum first, then the corner sweep." },
@@ -23,7 +23,7 @@
   ],
   faqs: [
     { q: "Why won't my broom reach corners?", a: "Straight bristles don't; an angled or corner cut keeps the face flush to walls and baseboards." },
-    { q: "How do I get the dust out of the dust pan?", a: "Empty over a bin and give the pan a light tap — a spring-hinge pan lets you dump without the dust cloud." },
+    { q: "How do I get the dust out of the dust pan?", a: "Empty it low over the bin and give the pan a light tap. An upright pan that locks open is easier to tip without lifting a dust cloud." },
     { q: "Can the angle broom do outdoor grit?", a: "Yes—angle bristles handle porches and garages fine; hard pavers may want the heavier stiff-bristle head." },
   ],
   related: ["libman-broom", "oxo-good-grips-broom", "libman-vs-oxo-brooms", "best-brooms", "how-to-remove-scuffs-and-marks"],
