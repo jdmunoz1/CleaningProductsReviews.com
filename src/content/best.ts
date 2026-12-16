@@ -15,8 +15,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "dyson-v15-detect",
       tag: "Best overall",
-      blurb: [P("The V15 Detect is the flagship reference for good reason: laser floor illumination, live particle counting and HEPA filtration justify the price tag if you want the whole experience. It's the strongest all-rounder on paper and in review consensus — you pay for the top, and it delivers it.")],
-      pros: ["Laser reveals invisible dust", "HEPA filtration", "Powerful auto mode", "Two batteries for long runtime"],
+      blurb: [P("The V15 Detect is the most fully featured cordless here: a laser head that lights up dust on hard floors, a piezo sensor that counts what you pick up, and an Auto mode that raises suction when it finds more. It is expensive, and worth it if you will use those features.")],
+      pros: ["Laser head shows dust on hard floors", "Dust sensor and readout", "Auto mode adjusts suction", "Click-in, removable battery"],
       cons: ["Very expensive", "Heavy for lengthy handheld use", "Overkill for small flats"],
     },
     {
@@ -29,16 +29,16 @@ export const bestLists: BestList[] = [
     {
       productSlug: "dyson-v8-origin",
       tag: "Best value",
-      blurb: [P("The V8 stays meaningful years after it launched because it nailed the essentials cheaply: strong suction, good battery life, tool-free conversions and real whole-machine filtration. It's less glamour and more trust — the value pick for first-time cordless buyers and anyone sceptical that they need a flagship.")],
-      pros: ["Proven suction at a fair price", "Whole-machine filtration", "Converts to handheld", "Trusted track record"],
+      blurb: [P("The V8 Origin+ is Dyson's plain stick: a Motorbar head whose de-tangling vanes clear wrapped hair, sealed filtration, up to 40 minutes of run time and a handheld mode. It suits first-time cordless buyers who don't need the laser models' extras.")],
+      pros: ["De-tangling Motorbar head", "Sealed filtration", "Converts to handheld", "One-push bin emptying"],
       cons: ["No laser or particle display", "Smaller bin than newer Dyson models", "Not the lightest today"],
     },
     {
       productSlug: "bissell-airram",
       tag: "Best budget",
-      blurb: [P("The AirRam is the honest budget story: no flashy tech, just a simple, light, no-touch-dust machine that does hard floors and everyday cleans well. It's the right pick when the priority is getting a real vacuum for less, without the thin suction of bottom-shelf alternatives.")],
-      pros: ["Very affordable", "Lightweight one-touch use", "No-touch bin", "Good on hard floors"],
-      cons: ["Limited accessories", "Not for deep-pile carpet", "Average battery"],
+      blurb: [P("The AirRam is the budget pick for floors only: an upright-style cordless with a 22V battery rated at up to 40 minutes and a 0.6 liter Easy Empty bin. It has no handheld mode, so choose it when floors are the whole job.")],
+      pros: ["Low price", "Up to 40 minute run time", "Easy Empty bin", "Simple to use"],
+      cons: ["No handheld mode", "4 to 5 hour recharge", "Not for deep-pile carpet"],
     },
   ],
   buyingGuide: [
@@ -164,15 +164,15 @@ export const bestLists: BestList[] = [
     {
       productSlug: "bissell-cleanview",
       tag: "Best for pet hair",
-      blurb: [P("The CleanView combines one-pass pet pickup, swivel steering and a tangle-tolerant brushroll at a notably low price — the budget pick that still handles the hardest test (pet hair) as well as machines twice its price.")],
-      pros: ["Excellent pet-hair pickup", "Very affordable", "Swivel steering", "No-touch dirt cup"],
-      cons: ["Not the most powerful suction", "Plastic construction", "Filter requires care"],
+      blurb: [P("The CleanView Swivel Pet pairs a Triple Action brush roll with swivel steering and a Pet TurboEraser tool for stairs and upholstery, at a low price. It is the budget upright for pet homes with carpet.")],
+      pros: ["Pet TurboEraser tool", "Very affordable", "Swivel steering", "1 liter bagless tank"],
+      cons: ["Basic tool kit", "About 13 lb", "Brush roll needs hair clearing"],
     },
     {
       productSlug: "dyson-ball-upright",
       tag: "Best premium engineering",
-      blurb: [P("Dyson's Ball Multi Floor brings self-steering ball tech to the upright — pivoting around furniture, self-righting falls and whole-machine HEPA filtration. It's the premium-priced upright that actually innovates the form.")],
-      pros: ["Self-steering ball", "Self-righting", "HEPA filtration", "Cyclone power"],
+      blurb: [P("The Ball Multi Floor 2 steers on a ball that keeps the weight low, adjusts its cleaner head between carpet and hard floors on its own, and seals in whole-machine HEPA filtration. It costs more than most uprights, and the steering and filtration are what you pay for.")],
+      pros: ["Ball steering", "Self-adjusting head", "Whole-machine HEPA", "Corded, no run-time limit"],
       cons: ["Premium price", "Heavy", "Stairs awkward"],
     },
   ],
@@ -202,8 +202,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "dyson-v8-origin",
       tag: "Best all-rounder (convertible)",
-      blurb: [P("As a handheld, the V8's strength isn't a dedicated size — it's that one device handles both whole floors and, detached, becomes a genuinely strong handheld for stairs, cars and upholstery. For homes that want one cordless system to cover it all, it's the standout.")],
-      pros: ["Converts to strong handheld", "HEPA filtration", "Car/upholstery capable", "Trusted brand"],
+      blurb: [P("The V8 Origin+ isn't a dedicated handheld, and that's the point: one machine cleans the floors, then comes off its wand for stairs, the car and upholstery with the combination and crevice tools. For homes that want one cordless to cover it all, it's the standout.")],
+      pros: ["Converts to a handheld", "Sealed filtration", "Combination and crevice tools", "Floor cleaning too"],
       cons: ["Heavier dedicated-handheld-first users", "Pricier than purpose-built handhelds"],
     },
   ],
@@ -285,8 +285,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "dyson-v15-detect",
       tag: "Best premium cordless",
-      blurb: [P("On the premium end, the V15 pairs tangle-resistant engineering with HEPA filtration and live particle displays — genuinely reassuring for households balancing pet fur with allergy care. It's the top-ticket competitor to the Stratos for good reason.")],
-      pros: ["HEPA filtration", "Tangle-resistant tools", "Laser reveals hidden fur", "Strong suction"],
+      blurb: [P("On the premium end, the V15 brings a hair screw tool with an anti-tangle conical brush bar, whole-machine filtration and a laser head that lights up fur and dust on hard floors. It costs far more than the Stratos, so buy it for the laser and the dust sensor.")],
+      pros: ["Anti-tangle hair screw tool", "Whole-machine filtration", "Laser shows fur on hard floors", "Dust sensor readout"],
       cons: ["Premium price", "Heavier as handheld", "Overkill for small homes"],
     },
     {
@@ -299,9 +299,9 @@ export const bestLists: BestList[] = [
     {
       productSlug: "bissell-cleanview",
       tag: "Best budget upright",
-      blurb: [P("Bissell's CleanView is the affordable pet-hair upright that repeatedly surprises: one-pass pickup, tangle-tolerant design and a low price that makes it the starter pick for new pet owners. It's the sensible first machine for shelters and fosters too.")],
-      pros: ["Affordable entry", "One-pass pet pickup", "Swivel steering", "No-touch dirt cup"],
-      cons: ["Mid suction", "Plastic build", "Filter care required"],
+      blurb: [P("Bissell's CleanView Swivel Pet is the low-cost corded upright for new pet owners: a Triple Action brush roll for carpet, swivel steering and a Pet TurboEraser tool for hair on stairs and furniture. Clear the brush roll of wrapped hair now and then.")],
+      pros: ["Affordable entry", "Pet TurboEraser tool", "Swivel steering", "Long 25 ft cord"],
+      cons: ["No anti-tangle brush roll", "About 13 lb", "Basic tool kit"],
     },
   ],
   buyingGuide: [
@@ -320,19 +320,19 @@ export const bestLists: BestList[] = [
   slug: "best-carpet-cleaners",
   title: "Best Carpet Cleaners (2026)",
   description: "The best carpet cleaners for pet stains, deep cleaning and rental-grade extraction — honestly compared.",
-  metaDescription: "Research-based comparison of the best carpet cleaners for pet stains, deep cleaning and whole-room extraction — ProHeat, SpinScrub and rental-grade picks.",
+  metaDescription: "Research-based comparison of the best carpet cleaners for pet stains, deep cleaning and whole-room extraction: ProHeat, SpinScrub and rental-grade picks.",
   category: "carpet-cleaners",
   intro: [
-    P("A carpet cleaner (extractor) is the machine that turns stained, matted carpet back into something you're happy to walk on barefoot. The main purchase divide is heat(some models heat the cleaning solution to lift set-in stains) versus gentle value, and science/capacity decides the rest."),
+    P("A carpet cleaner (extractor) is the machine that turns stained, matted carpet back into something you're happy to walk on barefoot. Most home machines don't heat water; you fill them with hot tap water, and some help keep it warm. The bigger divides are agitation, tank size, cleaning settings and how much water the machine pulls back up."),
     P("No unit here was tested in our lab; every claim is grounded in manufacturer specifications and sustained owner feedback."),
   ],
   picks: [
     {
       productSlug: "bissell-proheat-2x-revolution",
       tag: "Best overall",
-      blurb: [P("The ProHeat 2X Revolution is the mainstream benchmark: heated solution, express-dry mode and pet tools that directly answer the two questions buyers ask ('will it lift stains?' and 'how long until the carpet's dry?'). Honestly thorough, slightly technique-dependent.")],
-      pros: ["Heated solution lifts stains", "Express dry mode", "Pet tools included", "Whole-room coverage"],
-      cons: ["Technique matters to avoid over-wetting", "Bulky on stairs", "Ongoing solution cost"],
+      blurb: [P("The ProHeat 2X Revolution Pet Pro answers the two questions buyers ask, 'will it lift stains?' and 'how long until the carpet's dry?', with a Clean Shot pretreater, express, deep and max settings and a 1 gallon tank. Bissell lists the 1986 model as no longer available, so buy it only at a good price.")],
+      pros: ["Clean Shot pretreater", "Express, deep and max settings", "Pet tools included", "1 gallon clean tank"],
+      cons: ["Technique matters to avoid over-wetting", "About 17.5 lb", "No longer listed by Bissell"],
     },
     {
       productSlug: "tineco-carpet-one",
@@ -351,20 +351,20 @@ export const bestLists: BestList[] = [
     {
       productSlug: "hoover-power-scrub-deluxe",
       tag: "Best value",
-      blurb: [P("Hoover's Power Scrub Deluxe brings SpinScrub brushes, automatic mixing and HeatForce warm-air drying to a value price. It's the affordable workhorse for high-traffic carpet and landlords prepping rentals. You trade heated cleaning water and premium build for solid, repeatable cleaning at a friendlier outlay.")],
+      blurb: [P("Hoover's Power Scrub Deluxe brings SpinScrub brushes, automatic mixing and HeatForce warm-air drying to a value price. It's the affordable workhorse for high-traffic carpet and landlords prepping rentals. You trade a premium build for solid, repeatable cleaning at a friendlier outlay.")],
       pros: ["SpinScrub agitation", "HeatForce drying", "Auto-mix accuracy", "Great price"],
-      cons: ["No heated solution", "Longer drying in humidity", "Mid-tier build"],
+      cons: ["No water heating", "Longer drying in humidity", "Mid-tier build"],
     },
     {
       productSlug: "bissell-little-green",
       tag: "Best for spots & pets",
-      blurb: [P("When the mess is a stain, not a whole carpet, the Little Green's portable extraction is unbeatable: heated cleaning, carry-to-the-mess design and a great tool for stools and car seats. Pair it with a full-size unit for the perfect house.")],
-      pros: ["Heated portable extraction", "Excellent on spots+cars", "Hose rinse mode", "Affordable"],
+      blurb: [P("When the mess is a stain, not a whole carpet, a portable like the Little Green goes to it: a tough stain tool, a stair tool and a hose that rinses itself, in a 9 lb machine. Pair it with a full-size unit for the whole house.")],
+      pros: ["Portable extraction", "Good on stairs and car seats", "Hose rinses itself", "Affordable"],
       cons: ["Small tanks", "Spot-size coverage only", "Corded"],
     },
   ],
   buyingGuide: [
-    P("Heat is the single biggest differentiator in carpet cleaners: heated solution (ProHeat-style) lifts set-in, greasy stains that cold extraction can't, at the cost of more technique. If stains are the problem, spend on heat."),
+    P("Start with warm water. Most home carpet cleaners don't heat it, so fill with hot tap water (never boiling), and pretreat set-in or greasy stains before you extract. A pretreat sprayer, like Bissell's Clean Shot, makes that step easier."),
     P("Think about 'how long until dry' rather than only cleaning while wet — express modes and strong water recovery translate to hallway usability the next morning."),
     P("Pet households should factor spot-cleaning: a portable spot cleaner + a full-size extractor covers both ends of the mess spectrum better than any single machine."),
     P("Budget for consumables: solution refills are ongoing, and a larger tank reduces how often you stop."),
@@ -372,7 +372,7 @@ export const bestLists: BestList[] = [
   methodology: [P("We shortlisted the most-purchased carpet cleaners and compared on heat, capacity, water recovery, agitation and tooling, using manufacturer specs and broad owner feedback. Our team did not lab-test these units; all ratings reflect research.")],
   faqs: [
     { q: "How often should I clean my carpets?", a: "Deep clean with an extractor every 3–6 months for maintenance, or after major stains/accidents. Vacuum weekly between." },
-    { q: "Is a heated carpet cleaner worth it?", a: "For set-in pet and grease stains, yes — heat meaningfully improves stain lift. For general freshness, a value machine suffices." },
+    { q: "Do home carpet cleaners heat the water?", a: "Most don't. Some, like Bissell's HeatWave models, help hot tap water stay warm while you clean. Fill with hot tap water and pretreat set-in stains." },
     { q: "Do I also need a spot cleaner?", a: "If you have pets or kids, yes — spot incidents happen between deep cleans, and portable extraction beats blotting with spray." },
   ],
 },
@@ -390,9 +390,9 @@ export const bestLists: BestList[] = [
     {
       productSlug: "bissell-little-green",
       tag: "Best overall",
-      blurb: [P("The Little Green ProHeat is the reference spot cleaner: heated cleaning for better lift, a tough brush for set-in marks, and honestly-sized tanks for the job. It wins the 'what do I carry to the mess' question more consistently than any alternative.")],
-      pros: ["Heated stain lifting", "Portable and powerful", "Pet/car/upholstery ready", "Hose rinse mode"],
-      cons: ["Small tanks", "Spot-size coverage only", "Corded"],
+      blurb: [P("The Little Green ProHeat is the portable many pet homes start with: a 3 inch tough stain tool, a 3-in-1 stair tool and a HydroRinse tool that flushes the hose after each job. Bissell lists the 2513G as no longer available, so check stock and price.")],
+      pros: ["Stain tool and stair tool", "Portable, about 9.2 lb", "Pet, car and upholstery ready", "Hose rinses itself"],
+      cons: ["Small 37 oz tank", "Spot-size coverage only", "No longer listed by Bissell"],
     },
     {
       productSlug: "hoover-spotclean",
@@ -403,15 +403,15 @@ export const bestLists: BestList[] = [
     },
   ],
   buyingGuide: [
-    P("Heat is the premium feature that lifts set-in marks. If your accidents are mostly fresh (puppy stage, kids), value models cope; pet households with old stains should pay the heat premium."),
+    P("None of these heat water. Fill with hot tap water; Bissell's HeatWave helps it stay warm. For old stains, what matters more is pretreating with an enzyme cleaner and taking your time with the extraction."),
     P("Tank size drives how many refills you'll do mid-job. Larger tanks mean fewer stops but a bigger, less portable unit — a real trade-off in the small category."),
     P("Enzymes and extraction are a pairing, not a rivalry: pre-treat with an enzyme, then extract with the machine — the machine adds the 'pull it out' step a spray can't."),
   ],
   methodology: [P("We shortlisted popular portable extractors and compared on heat, portability, tanks and value from manufacturer data plus owner feedback. Our team did not lab-test these units.")],
   faqs: [
     { q: "Can a spot cleaner replace a full-size carpet cleaner?", a: "For spot incidents yes, but not for whole-carpet deep cleaning — they're complements, not substitutes." },
-    { q: "Are spot cleaners good for car seats?", a: "Yes — portability plus heated extraction is the ideal car interior setup for fabric seats and upholstery." },
-    { q: "How do I stop the machine smelling between uses?", a: "Empty and rinse the tanks and hose after each use, run the rinse mode, and dry the unit open before storing." },
+    { q: "Are spot cleaners good for car seats?", a: "Yes. A portable goes to the car, and the small tools suit fabric seats and upholstery." },
+    { q: "How do I stop the machine smelling between uses?", a: "Empty and rinse the tanks after each use, flush the hose with the rinse tool or Self-Clean, and dry the unit open before storing." },
   ],
 },
 {
@@ -435,8 +435,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "bissell-steambuddy",
       tag: "Best handheld",
-      blurb: [P("The SteamBuddy is the on-ramp to steam cleaning for the job most chemical sprays fail at: grout lines, tiles and appliance edges. Handheld, fast to heat, and cheap enough to try — the perfect complement to a mop or an entry point on its own.")],
-      pros: ["Excellent on grout", "Chemical-free steam", "Fast heat-up", "Very affordable"],
+      blurb: [P("The Bissell Steam Shot is a cheap way to try steam on the jobs sprays struggle with: grout lines, sealed tile and appliance edges. It heats in about 3 minutes and comes with brushes, a scraper and nozzles. A good partner for a steam mop.")],
+      pros: ["Good on grout", "Chemical-free steam", "Brushes and scraper included", "Very affordable"],
       cons: ["Small tank", "Manual scrubbing for stubborn marks", "Not a floor machine"],
     },
   ],
@@ -834,8 +834,8 @@ export const bestLists: BestList[] = [
       productSlug: "bissell-spinwave",
       tag: "Best electric scrubber",
       blurb: [P("The SpinWave turns scrubbing into steering: dual spinning pads wash sealed floors with little force from you. It's the upgrade for homes that find manual mopping physically punishing — the machine does the agitation.")],
-      pros: ["Dual spinning pads", "Low-profile reach", "Splash guard", "Simple to use"],
-      cons: ["Not a steam mop", "Pads need washing", "Sealed floors only"],
+      pros: ["Dual spinning pads", "On-demand spray", "Soft and scrubby pads", "Simple to use"],
+      cons: ["Corded", "No debris pickup", "Sealed floors only"],
     },
     {
       productSlug: "tineco-floor-one-s7",
@@ -974,8 +974,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "gain-laundry-detergent",
       tag: "Best for scent lovers",
-      blurb: [P("Gain puts the signature fragrance front and centre — P&G enzyme tech behind it and a lingering scent on clothes. If you want laundry that smells like something, this is the pick.")],
-      pros: ["Lingering scent", "Stain enzymes", "HE-safe", "Mid-tier price"],
+      blurb: [P("Gain puts the scent first: its Original fragrance carries through to dry clothes, and the ingredient list includes three enzymes for everyday soils. If you want laundry that smells noticeably clean, this is the pick.")],
+      pros: ["Long-lasting scent", "Enzymes on the label", "HE-safe", "Mid-tier price"],
       cons: ["Strong fragrance", "Scented only", "Set stains need pretreat"],
     },
     {

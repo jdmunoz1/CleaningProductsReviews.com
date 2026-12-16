@@ -65,8 +65,8 @@
       productSlug: "bissell-spinwave",
       tag: "Best electric scrubber",
       blurb: [P("The SpinWave turns scrubbing into steering: dual spinning pads wash sealed floors with little force from you. It's the upgrade for homes that find manual mopping physically punishing — the machine does the agitation.")],
-      pros: ["Dual spinning pads", "Low-profile reach", "Splash guard", "Simple to use"],
-      cons: ["Not a steam mop", "Pads need washing", "Sealed floors only"],
+      pros: ["Dual spinning pads", "On-demand spray", "Soft and scrubby pads", "Simple to use"],
+      cons: ["Corded", "No debris pickup", "Sealed floors only"],
     },
     {
       productSlug: "tineco-floor-one-s7",

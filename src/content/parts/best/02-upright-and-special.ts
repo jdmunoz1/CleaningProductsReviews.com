@@ -26,15 +26,15 @@
     {
       productSlug: "bissell-cleanview",
       tag: "Best for pet hair",
-      blurb: [P("The CleanView combines one-pass pet pickup, swivel steering and a tangle-tolerant brushroll at a notably low price — the budget pick that still handles the hardest test (pet hair) as well as machines twice its price.")],
-      pros: ["Excellent pet-hair pickup", "Very affordable", "Swivel steering", "No-touch dirt cup"],
-      cons: ["Not the most powerful suction", "Plastic construction", "Filter requires care"],
+      blurb: [P("The CleanView Swivel Pet pairs a Triple Action brush roll with swivel steering and a Pet TurboEraser tool for stairs and upholstery, at a low price. It is the budget upright for pet homes with carpet.")],
+      pros: ["Pet TurboEraser tool", "Very affordable", "Swivel steering", "1 liter bagless tank"],
+      cons: ["Basic tool kit", "About 13 lb", "Brush roll needs hair clearing"],
     },
     {
       productSlug: "dyson-ball-upright",
       tag: "Best premium engineering",
-      blurb: [P("Dyson's Ball Multi Floor brings self-steering ball tech to the upright — pivoting around furniture, self-righting falls and whole-machine HEPA filtration. It's the premium-priced upright that actually innovates the form.")],
-      pros: ["Self-steering ball", "Self-righting", "HEPA filtration", "Cyclone power"],
+      blurb: [P("The Ball Multi Floor 2 steers on a ball that keeps the weight low, adjusts its cleaner head between carpet and hard floors on its own, and seals in whole-machine HEPA filtration. It costs more than most uprights, and the steering and filtration are what you pay for.")],
+      pros: ["Ball steering", "Self-adjusting head", "Whole-machine HEPA", "Corded, no run-time limit"],
       cons: ["Premium price", "Heavy", "Stairs awkward"],
     },
   ],
@@ -64,8 +64,8 @@
     {
       productSlug: "dyson-v8-origin",
       tag: "Best all-rounder (convertible)",
-      blurb: [P("As a handheld, the V8's strength isn't a dedicated size — it's that one device handles both whole floors and, detached, becomes a genuinely strong handheld for stairs, cars and upholstery. For homes that want one cordless system to cover it all, it's the standout.")],
-      pros: ["Converts to strong handheld", "HEPA filtration", "Car/upholstery capable", "Trusted brand"],
+      blurb: [P("The V8 Origin+ isn't a dedicated handheld, and that's the point: one machine cleans the floors, then comes off its wand for stairs, the car and upholstery with the combination and crevice tools. For homes that want one cordless to cover it all, it's the standout.")],
+      pros: ["Converts to a handheld", "Sealed filtration", "Combination and crevice tools", "Floor cleaning too"],
       cons: ["Heavier dedicated-handheld-first users", "Pricier than purpose-built handhelds"],
     },
   ],
@@ -147,8 +147,8 @@
     {
       productSlug: "dyson-v15-detect",
       tag: "Best premium cordless",
-      blurb: [P("On the premium end, the V15 pairs tangle-resistant engineering with HEPA filtration and live particle displays — genuinely reassuring for households balancing pet fur with allergy care. It's the top-ticket competitor to the Stratos for good reason.")],
-      pros: ["HEPA filtration", "Tangle-resistant tools", "Laser reveals hidden fur", "Strong suction"],
+      blurb: [P("On the premium end, the V15 brings a hair screw tool with an anti-tangle conical brush bar, whole-machine filtration and a laser head that lights up fur and dust on hard floors. It costs far more than the Stratos, so buy it for the laser and the dust sensor.")],
+      pros: ["Anti-tangle hair screw tool", "Whole-machine filtration", "Laser shows fur on hard floors", "Dust sensor readout"],
       cons: ["Premium price", "Heavier as handheld", "Overkill for small homes"],
     },
     {
@@ -161,9 +161,9 @@
     {
       productSlug: "bissell-cleanview",
       tag: "Best budget upright",
-      blurb: [P("Bissell's CleanView is the affordable pet-hair upright that repeatedly surprises: one-pass pickup, tangle-tolerant design and a low price that makes it the starter pick for new pet owners. It's the sensible first machine for shelters and fosters too.")],
-      pros: ["Affordable entry", "One-pass pet pickup", "Swivel steering", "No-touch dirt cup"],
-      cons: ["Mid suction", "Plastic build", "Filter care required"],
+      blurb: [P("Bissell's CleanView Swivel Pet is the low-cost corded upright for new pet owners: a Triple Action brush roll for carpet, swivel steering and a Pet TurboEraser tool for hair on stairs and furniture. Clear the brush roll of wrapped hair now and then.")],
+      pros: ["Affordable entry", "Pet TurboEraser tool", "Swivel steering", "Long 25 ft cord"],
+      cons: ["No anti-tangle brush roll", "About 13 lb", "Basic tool kit"],
     },
   ],
   buyingGuide: [

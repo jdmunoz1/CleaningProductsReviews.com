@@ -21,10 +21,10 @@
     P("Steam is a hot-hygiene event: it kills surface pathogens and lifts film with no chemical residue. Spin mops are a physical-scrub event: rotation loosens stuck-on grime but leaves more moisture behind."),
   ],
   performance: [
-    P("On daily hard-floor hygiene, steam (Shark S3) wins the 'sanitise without chemicals' contest; on ground-in grime and stuck-on food, the spin mop (SpinWave) scrubs harder mechanically."),
+    P("On daily hard-floor hygiene, steam (Shark S3) cleans without chemicals; on ground-in grime and stuck-on food, a powered spin mop like the SpinWave scrubs with its spinning pads and lets you spray solution only where you need it."),
   ],
   maintenance: [
-    P("Steam mops: wash the pads after use, and manage water hardness to avoid scale. Spin mops: wash pads, empty tank."),
+    P("Steam mops: wash the pads after use, and manage water hardness to avoid scale. Spin mops: wash the pads and empty and rinse the tank. Bissell recommends its own formulas in the SpinWave."),
   ],
   useCases: [
     P("Steam for households wanting chemical-free sanitising + fast-drying hygiene; spin mop for ground-in grime you need to wear off — or use both across the week."),
@@ -65,7 +65,7 @@
     P("The spot cleaner is a carry-to-the-mess purchase: take it to the incident, work the stain, done. The full-size is an occasion machine: surfaces, stamps, whole-room turnover. One is a rifle, the other the field gun."),
   ],
   performance: [
-    P("For pet accidents on a couch or car seat the Little Green's portability is unbeatable. For a year of foot traffic across a living room, the ProHeat's coverage and hot cleaning are the answer."),
+    P("For pet accidents on a couch or car seat the Little Green's portability is hard to beat. For a year of foot traffic across a living room, the ProHeat's 1 gallon tank, wide brush and deep and max settings are the answer. Bissell lists both of these models as no longer available, so the same split applies to their current replacements."),
   ],
   maintenance: [
     P("Both need tank/brush roll hygiene after use; the portable is the faster one to keep clean."),
@@ -75,7 +75,7 @@
   ],
   winnerByCategory: [
     { category: "Pet incidents", winner: "a", note: "Portable goes to the stain." },
-    { category: "Whole-room deep clean", winner: "b", note: "Coverage and hot cleaning." },
+    { category: "Whole-room deep clean", winner: "b", note: "Coverage and cleaning settings." },
     { category: "Storage footprint", winner: "a", note: "Fits a cupboard." },
     { category: "Per-room cleaning speed", winner: "b", note: "Large tanks." },
   ],

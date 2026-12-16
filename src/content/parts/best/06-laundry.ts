@@ -25,8 +25,8 @@
     {
       productSlug: "gain-laundry-detergent",
       tag: "Best for scent lovers",
-      blurb: [P("Gain puts the signature fragrance front and centre — P&G enzyme tech behind it and a lingering scent on clothes. If you want laundry that smells like something, this is the pick.")],
-      pros: ["Lingering scent", "Stain enzymes", "HE-safe", "Mid-tier price"],
+      blurb: [P("Gain puts the scent first: its Original fragrance carries through to dry clothes, and the ingredient list includes three enzymes for everyday soils. If you want laundry that smells noticeably clean, this is the pick.")],
+      pros: ["Long-lasting scent", "Enzymes on the label", "HE-safe", "Mid-tier price"],
       cons: ["Strong fragrance", "Scented only", "Set stains need pretreat"],
     },
     {

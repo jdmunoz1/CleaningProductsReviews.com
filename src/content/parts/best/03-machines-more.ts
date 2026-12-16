@@ -2,19 +2,19 @@
   slug: "best-carpet-cleaners",
   title: "Best Carpet Cleaners (2026)",
   description: "The best carpet cleaners for pet stains, deep cleaning and rental-grade extraction — honestly compared.",
-  metaDescription: "Research-based comparison of the best carpet cleaners for pet stains, deep cleaning and whole-room extraction — ProHeat, SpinScrub and rental-grade picks.",
+  metaDescription: "Research-based comparison of the best carpet cleaners for pet stains, deep cleaning and whole-room extraction: ProHeat, SpinScrub and rental-grade picks.",
   category: "carpet-cleaners",
   intro: [
-    P("A carpet cleaner (extractor) is the machine that turns stained, matted carpet back into something you're happy to walk on barefoot. The main purchase divide is heat(some models heat the cleaning solution to lift set-in stains) versus gentle value, and science/capacity decides the rest."),
+    P("A carpet cleaner (extractor) is the machine that turns stained, matted carpet back into something you're happy to walk on barefoot. Most home machines don't heat water; you fill them with hot tap water, and some help keep it warm. The bigger divides are agitation, tank size, cleaning settings and how much water the machine pulls back up."),
     P("No unit here was tested in our lab; every claim is grounded in manufacturer specifications and sustained owner feedback."),
   ],
   picks: [
     {
       productSlug: "bissell-proheat-2x-revolution",
       tag: "Best overall",
-      blurb: [P("The ProHeat 2X Revolution is the mainstream benchmark: heated solution, express-dry mode and pet tools that directly answer the two questions buyers ask ('will it lift stains?' and 'how long until the carpet's dry?'). Honestly thorough, slightly technique-dependent.")],
-      pros: ["Heated solution lifts stains", "Express dry mode", "Pet tools included", "Whole-room coverage"],
-      cons: ["Technique matters to avoid over-wetting", "Bulky on stairs", "Ongoing solution cost"],
+      blurb: [P("The ProHeat 2X Revolution Pet Pro answers the two questions buyers ask, 'will it lift stains?' and 'how long until the carpet's dry?', with a Clean Shot pretreater, express, deep and max settings and a 1 gallon tank. Bissell lists the 1986 model as no longer available, so buy it only at a good price.")],
+      pros: ["Clean Shot pretreater", "Express, deep and max settings", "Pet tools included", "1 gallon clean tank"],
+      cons: ["Technique matters to avoid over-wetting", "About 17.5 lb", "No longer listed by Bissell"],
     },
     {
       productSlug: "tineco-carpet-one",
@@ -33,20 +33,20 @@
     {
       productSlug: "hoover-power-scrub-deluxe",
       tag: "Best value",
-      blurb: [P("Hoover's Power Scrub Deluxe brings SpinScrub brushes, automatic mixing and HeatForce warm-air drying to a value price. It's the affordable workhorse for high-traffic carpet and landlords prepping rentals. You trade heated cleaning water and premium build for solid, repeatable cleaning at a friendlier outlay.")],
+      blurb: [P("Hoover's Power Scrub Deluxe brings SpinScrub brushes, automatic mixing and HeatForce warm-air drying to a value price. It's the affordable workhorse for high-traffic carpet and landlords prepping rentals. You trade a premium build for solid, repeatable cleaning at a friendlier outlay.")],
       pros: ["SpinScrub agitation", "HeatForce drying", "Auto-mix accuracy", "Great price"],
-      cons: ["No heated solution", "Longer drying in humidity", "Mid-tier build"],
+      cons: ["No water heating", "Longer drying in humidity", "Mid-tier build"],
     },
     {
       productSlug: "bissell-little-green",
       tag: "Best for spots & pets",
-      blurb: [P("When the mess is a stain, not a whole carpet, the Little Green's portable extraction is unbeatable: heated cleaning, carry-to-the-mess design and a great tool for stools and car seats. Pair it with a full-size unit for the perfect house.")],
-      pros: ["Heated portable extraction", "Excellent on spots+cars", "Hose rinse mode", "Affordable"],
+      blurb: [P("When the mess is a stain, not a whole carpet, a portable like the Little Green goes to it: a tough stain tool, a stair tool and a hose that rinses itself, in a 9 lb machine. Pair it with a full-size unit for the whole house.")],
+      pros: ["Portable extraction", "Good on stairs and car seats", "Hose rinses itself", "Affordable"],
       cons: ["Small tanks", "Spot-size coverage only", "Corded"],
     },
   ],
   buyingGuide: [
-    P("Heat is the single biggest differentiator in carpet cleaners: heated solution (ProHeat-style) lifts set-in, greasy stains that cold extraction can't, at the cost of more technique. If stains are the problem, spend on heat."),
+    P("Start with warm water. Most home carpet cleaners don't heat it, so fill with hot tap water (never boiling), and pretreat set-in or greasy stains before you extract. A pretreat sprayer, like Bissell's Clean Shot, makes that step easier."),
     P("Think about 'how long until dry' rather than only cleaning while wet — express modes and strong water recovery translate to hallway usability the next morning."),
     P("Pet households should factor spot-cleaning: a portable spot cleaner + a full-size extractor covers both ends of the mess spectrum better than any single machine."),
     P("Budget for consumables: solution refills are ongoing, and a larger tank reduces how often you stop."),
@@ -54,7 +54,7 @@
   methodology: [P("We shortlisted the most-purchased carpet cleaners and compared on heat, capacity, water recovery, agitation and tooling, using manufacturer specs and broad owner feedback. Our team did not lab-test these units; all ratings reflect research.")],
   faqs: [
     { q: "How often should I clean my carpets?", a: "Deep clean with an extractor every 3–6 months for maintenance, or after major stains/accidents. Vacuum weekly between." },
-    { q: "Is a heated carpet cleaner worth it?", a: "For set-in pet and grease stains, yes — heat meaningfully improves stain lift. For general freshness, a value machine suffices." },
+    { q: "Do home carpet cleaners heat the water?", a: "Most don't. Some, like Bissell's HeatWave models, help hot tap water stay warm while you clean. Fill with hot tap water and pretreat set-in stains." },
     { q: "Do I also need a spot cleaner?", a: "If you have pets or kids, yes — spot incidents happen between deep cleans, and portable extraction beats blotting with spray." },
   ],
 },
@@ -72,9 +72,9 @@
     {
       productSlug: "bissell-little-green",
       tag: "Best overall",
-      blurb: [P("The Little Green ProHeat is the reference spot cleaner: heated cleaning for better lift, a tough brush for set-in marks, and honestly-sized tanks for the job. It wins the 'what do I carry to the mess' question more consistently than any alternative.")],
-      pros: ["Heated stain lifting", "Portable and powerful", "Pet/car/upholstery ready", "Hose rinse mode"],
-      cons: ["Small tanks", "Spot-size coverage only", "Corded"],
+      blurb: [P("The Little Green ProHeat is the portable many pet homes start with: a 3 inch tough stain tool, a 3-in-1 stair tool and a HydroRinse tool that flushes the hose after each job. Bissell lists the 2513G as no longer available, so check stock and price.")],
+      pros: ["Stain tool and stair tool", "Portable, about 9.2 lb", "Pet, car and upholstery ready", "Hose rinses itself"],
+      cons: ["Small 37 oz tank", "Spot-size coverage only", "No longer listed by Bissell"],
     },
     {
       productSlug: "hoover-spotclean",
@@ -85,15 +85,15 @@
     },
   ],
   buyingGuide: [
-    P("Heat is the premium feature that lifts set-in marks. If your accidents are mostly fresh (puppy stage, kids), value models cope; pet households with old stains should pay the heat premium."),
+    P("None of these heat water. Fill with hot tap water; Bissell's HeatWave helps it stay warm. For old stains, what matters more is pretreating with an enzyme cleaner and taking your time with the extraction."),
     P("Tank size drives how many refills you'll do mid-job. Larger tanks mean fewer stops but a bigger, less portable unit — a real trade-off in the small category."),
     P("Enzymes and extraction are a pairing, not a rivalry: pre-treat with an enzyme, then extract with the machine — the machine adds the 'pull it out' step a spray can't."),
   ],
   methodology: [P("We shortlisted popular portable extractors and compared on heat, portability, tanks and value from manufacturer data plus owner feedback. Our team did not lab-test these units.")],
   faqs: [
     { q: "Can a spot cleaner replace a full-size carpet cleaner?", a: "For spot incidents yes, but not for whole-carpet deep cleaning — they're complements, not substitutes." },
-    { q: "Are spot cleaners good for car seats?", a: "Yes — portability plus heated extraction is the ideal car interior setup for fabric seats and upholstery." },
-    { q: "How do I stop the machine smelling between uses?", a: "Empty and rinse the tanks and hose after each use, run the rinse mode, and dry the unit open before storing." },
+    { q: "Are spot cleaners good for car seats?", a: "Yes. A portable goes to the car, and the small tools suit fabric seats and upholstery." },
+    { q: "How do I stop the machine smelling between uses?", a: "Empty and rinse the tanks after each use, flush the hose with the rinse tool or Self-Clean, and dry the unit open before storing." },
   ],
 },
 {
@@ -117,8 +117,8 @@
     {
       productSlug: "bissell-steambuddy",
       tag: "Best handheld",
-      blurb: [P("The SteamBuddy is the on-ramp to steam cleaning for the job most chemical sprays fail at: grout lines, tiles and appliance edges. Handheld, fast to heat, and cheap enough to try — the perfect complement to a mop or an entry point on its own.")],
-      pros: ["Excellent on grout", "Chemical-free steam", "Fast heat-up", "Very affordable"],
+      blurb: [P("The Bissell Steam Shot is a cheap way to try steam on the jobs sprays struggle with: grout lines, sealed tile and appliance edges. It heats in about 3 minutes and comes with brushes, a scraper and nozzles. A good partner for a steam mop.")],
+      pros: ["Good on grout", "Chemical-free steam", "Brushes and scraper included", "Very affordable"],
       cons: ["Small tank", "Manual scrubbing for stubborn marks", "Not a floor machine"],
     },
   ],

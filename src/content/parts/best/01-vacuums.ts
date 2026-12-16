@@ -12,8 +12,8 @@
     {
       productSlug: "dyson-v15-detect",
       tag: "Best overall",
-      blurb: [P("The V15 Detect is the flagship reference for good reason: laser floor illumination, live particle counting and HEPA filtration justify the price tag if you want the whole experience. It's the strongest all-rounder on paper and in review consensus — you pay for the top, and it delivers it.")],
-      pros: ["Laser reveals invisible dust", "HEPA filtration", "Powerful auto mode", "Two batteries for long runtime"],
+      blurb: [P("The V15 Detect is the most fully featured cordless here: a laser head that lights up dust on hard floors, a piezo sensor that counts what you pick up, and an Auto mode that raises suction when it finds more. It is expensive, and worth it if you will use those features.")],
+      pros: ["Laser head shows dust on hard floors", "Dust sensor and readout", "Auto mode adjusts suction", "Click-in, removable battery"],
       cons: ["Very expensive", "Heavy for lengthy handheld use", "Overkill for small flats"],
     },
     {
@@ -26,16 +26,16 @@
     {
       productSlug: "dyson-v8-origin",
       tag: "Best value",
-      blurb: [P("The V8 stays meaningful years after it launched because it nailed the essentials cheaply: strong suction, good battery life, tool-free conversions and real whole-machine filtration. It's less glamour and more trust — the value pick for first-time cordless buyers and anyone sceptical that they need a flagship.")],
-      pros: ["Proven suction at a fair price", "Whole-machine filtration", "Converts to handheld", "Trusted track record"],
+      blurb: [P("The V8 Origin+ is Dyson's plain stick: a Motorbar head whose de-tangling vanes clear wrapped hair, sealed filtration, up to 40 minutes of run time and a handheld mode. It suits first-time cordless buyers who don't need the laser models' extras.")],
+      pros: ["De-tangling Motorbar head", "Sealed filtration", "Converts to handheld", "One-push bin emptying"],
       cons: ["No laser or particle display", "Smaller bin than newer Dyson models", "Not the lightest today"],
     },
     {
       productSlug: "bissell-airram",
       tag: "Best budget",
-      blurb: [P("The AirRam is the honest budget story: no flashy tech, just a simple, light, no-touch-dust machine that does hard floors and everyday cleans well. It's the right pick when the priority is getting a real vacuum for less, without the thin suction of bottom-shelf alternatives.")],
-      pros: ["Very affordable", "Lightweight one-touch use", "No-touch bin", "Good on hard floors"],
-      cons: ["Limited accessories", "Not for deep-pile carpet", "Average battery"],
+      blurb: [P("The AirRam is the budget pick for floors only: an upright-style cordless with a 22V battery rated at up to 40 minutes and a 0.6 liter Easy Empty bin. It has no handheld mode, so choose it when floors are the whole job.")],
+      pros: ["Low price", "Up to 40 minute run time", "Easy Empty bin", "Simple to use"],
+      cons: ["No handheld mode", "4 to 5 hour recharge", "Not for deep-pile carpet"],
     },
   ],
   buyingGuide: [
