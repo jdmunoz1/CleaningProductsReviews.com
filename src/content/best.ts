@@ -698,8 +698,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "clorox-toilet-bowl",
       tag: "Best thick-cling formula",
-      blurb: [P("Clorox's thick gel is the textbook toilet cleaner: dispenses under the rim, clings above the waterline and dissolves hard-water rings while disinfecting. Widespread, cheap, and exactly as effective as the format promises.")],
-      pros: ["Thick gel clings", "Dissolves rings", "Disinfects", "Budget priced"],
+      blurb: [P("Clorox's clinging bleach gel is the textbook weekly toilet clean: squeeze it under the rim, brush, leave it 10 minutes and flush. It whitens the bowl and kills germs, but Clorox says bleach won't touch rust or hard-water rings, so those need an acid cleaner on another day.")],
+      pros: ["Thick gel clings", "Whitens and lifts stains", "Disinfects", "Budget priced"],
       cons: ["Bleach caution near skin/acid", "Needs contact time", "Brushing still needed"],
     },
     {

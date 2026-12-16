@@ -50,9 +50,9 @@
   table: [
     { feature: "Base chemistry", a: "Bleach-based", b: "Bleach-based disinfectant" },
     { feature: "Cling", a: "Thick gel under the rim", b: "Thick gel formula" },
-    { feature: "Best on", a: "Routine + ring maintenance", b: "Disinfection with routine cleaning" },
+    { feature: "Best on", a: "Weekly whitening and stain removal", b: "Disinfection with routine cleaning" },
     { feature: "Key difference", a: "Aggressive whitening bleach", b: "Broad disinfecting claim" },
-    { feature: "Freshness", a: "Cleans each flush", b: "Cleans and sanitises each flush" },
+    { feature: "Freshness", a: "10-minute wait, then flush", b: "Contact time per label, then flush" },
   ],
   differences: [P("Both are thick-gel bleach cleaners that sit under the rim and lift stains with flush contact. Clorox leans on aggressive bleach whitening; Lysol emphasises the disinfecting claim alongside cleaning. In practice they perform the same daily job almost interchangeably — formula preference decides.")],
   performance: [P("On the ring and under-rim stains, both thick gels do the work when given contact time before brushing. Neither replaces the brush — both make brushing less frequent and easier when it's needed.")],

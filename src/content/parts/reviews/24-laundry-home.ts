@@ -46,7 +46,7 @@
   strengths: [P("The gel cling is the real advantage — on a vertical collar or a rag, the chemistry stays on the stain and works rather than dripping away."), P("Genuinely handles the set-in class of stains with the right dwell.")],
   weaknesses: [P("Still not a catch-all — set dyes and certain chemicals need professional help."), P("Agitation and dwell time are on you.")],
   value: [P("Concentrated pretreat means small-bottle efficiency; effectively the cheapest insurance for a favourite shirt.")],
-  pros: ["Gel clings to stain", "Penetrates set marks", "Scrubbing tip", "Value per dose"],
+  pros: ["Gel clings to stain", "Penetrates set marks", "Rub-in gel", "Value per dose"],
   cons: ["Not all stains", "Needs dwell and agitation"],
   alternatives: ["oxi-clean-maxforce", "tide-hygienic-clean", "persil-proclean"],
   faqs: [
