@@ -12,8 +12,8 @@
     {
       productSlug: "ecover-laundry-liquid",
       tag: "Best plant-based everyday jug",
-      blurb: [P("Ecover swaps petrochemicals for plant-based clean that performs like the conventional bottle, cold-water efficient and mild on scent — the seamless green switch for everyday loads.")],
-      pros: ["Plant-based clean", "Cold-water efficient", "Sensitive-skin friendly", "Trusted eco brand"],
+      blurb: [P("Ecover uses plant-based, biodegradable ingredients in a jug that pours and doses like the conventional one, with a fragrance-free Zero version for sensitive skin. The seamless green switch for everyday loads.")],
+      pros: ["Plant-based clean", "Biodegradable ingredients", "Fragrance-free option", "Trusted eco brand"],
       cons: ["Premium price", "Not for heavy set-in stains"],
     },
     {

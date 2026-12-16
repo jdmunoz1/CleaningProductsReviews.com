@@ -50,8 +50,8 @@
     {
       productSlug: "affresh-washer-cleaner",
       tag: "Best maintenance tablet",
-      blurb: [P("affresh is the trusted all-in-one: a tablet that descales and removes odour-causing buildup inside the washer, used monthly. It's the purchase that turns a smelly machine back into a clean-machine, and prevents the next cycle of odour.")],
-      pros: ["Removes residue at the source", "Monthly simplicity", "Descales + deodorises", "Works for top & front load"],
+      blurb: [P("affresh is the easy monthly habit: one time-release tablet in the empty drum, a Clean Washer or hot cycle, and it cleans residue from the drum, gasket area and dispensers. Use it monthly or every 30 washes to keep the smell from coming back.")],
+      pros: ["Removes residue at the source", "Monthly simplicity", "Pre-measured tablet", "Works in HE, top and front load"],
       cons: ["Needs regular use", "Doesn't fix broken seals", "Maintenance not escape"],
     },
   ],

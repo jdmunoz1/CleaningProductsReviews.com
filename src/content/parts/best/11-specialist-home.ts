@@ -71,9 +71,9 @@
     {
       productSlug: "weiman-furniture-polish",
       tag: "Best one-step clean-and-shine",
-      blurb: [P("Three-in-one from the trusted Weiman family — cleans as it shines, finishes with an anti-dust coating, and suits busy households that want a combined step.")],
-      pros: ["Cleans & shines", "Anti-dust coating", "Trusted brand", "One-step simple"],
-      cons: ["Aerosol can", "Not for raw wood"],
+      blurb: [P("Weiman's cleaner and polish cleans, conditions and shines finished wood in one step, with no silicone or wax to build up and a UV screen against sun fading. Keep it off wood floors and stairs.")],
+      pros: ["Cleans & shines", "No silicone or wax", "UV screen", "One-step simple"],
+      cons: ["Aerosol can", "Not for wood floors"],
     },
   ],
   buyingGuide: [

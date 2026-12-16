@@ -109,8 +109,8 @@
     {
       productSlug: "weiman-stainless-wipes",
       tag: "Best everyday wipes",
-      blurb: [P("Weiman wipes give the fast finger-print removal and chime of a protective pass in one motion. They're the default for whole-appliance weeks because they're quick to grab and just as quick to throw away. Good protection between deep shines.")],
-      pros: ["Instant shine", "Removes fingerprints", "Protective film", "Wipe-go format"],
+      blurb: [P("Weiman wipes cut grease, leave a streak-free shine and help stainless resist fingerprints in one pass. They're the default for whole-appliance weeks because they're quick to grab and just as quick to throw away.")],
+      pros: ["Instant shine", "Removes fingerprints", "Resists smudges", "Wipe-go format"],
       cons: ["Not a deep cleaner", "Per-wipe cost"],
     },
     {

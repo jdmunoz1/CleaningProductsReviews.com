@@ -12,7 +12,7 @@
     {
       productSlug: "ecover-multi-surface",
       tag: "Best everyday all-purpose spray",
-      blurb: [P("Ecover Multi-Surface Spray is the straight-swap green cleaner: same spray-and-wipe habit as the conventional kitchen spray, plant-based formula, and a mild scent that doesn't linger. It's the most frictionless way into green cleaning because it asks nothing new of you.")],
+      blurb: [P("Ecover Multi-Surface Spray is the straight-swap green cleaner: same spray-and-wipe habit as the conventional kitchen spray, plant-based, biodegradable ingredients, and a mild scent that doesn't linger. It's the most frictionless way into green cleaning because it asks nothing new of you.")],
       pros: ["Plant-based formula", "Cuts grease", "Mild scent", "Budget-neutral"],
       cons: ["Not for baked-on carbon", "Bottle not always refillable"],
     },
@@ -71,8 +71,8 @@
     {
       productSlug: "ecover-dish-soap",
       tag: "Best hand dish liquid",
-      blurb: [P("Ecover Dish Soap is the everyday green dish liquid: a plant-based formula that cuts grease with a mild, food-friendly scent and is kind to hands. It's the least dramatic change a household can make at the sink, which is precisely its appeal.")],
-      pros: ["Plant-based formula", "Cuts grease", "Mild scent", "Kind to hands"],
+      blurb: [P("Ecover Dish Soap is the everyday green dish liquid: plant-based ingredients that cut grease, one squeeze for a sink of dishes, and a fragrance-free Zero version tested on sensitive skin. It's the least dramatic change a household can make at the sink, which is precisely its appeal.")],
+      pros: ["Plant-based formula", "Cuts grease", "Mild scent", "Fragrance-free Zero option"],
       cons: ["Not for baked-on trays", "Plastic unless refill chosen"],
     },
     {

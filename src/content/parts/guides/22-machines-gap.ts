@@ -75,7 +75,7 @@
       P("Sensitive skin or fragrance-free preference? A dye-and-fragrance-free formula like Seventh Generation Free & Clear is the trusted pick — plant-based, biodegradable, low-sudsing and HE-compatible. Cleaner aesthetics still matter to a lot of households."),
       { type: "product", slug: "seventh-generation-free-clear" },
       { type: "h2", text: "Liquid vs pods" },
-      P("Liquid detergents like Ecover are the classic on-ramp — effective in cold water, biodegradable, with a mild scent. Pods like Dropps pre-measure the dose, kill overdosing waste and come in plastic-free packaging — at a per-load premium. Both clean; the choice is ritual (pour) versus convenience (pop)."),
+      P("Liquid detergents like Ecover are the classic on-ramp: plant-based, biodegradable ingredients and a fragrance-free version for sensitive skin. Pods like Dropps pre-measure the dose, kill overdosing waste and come in plastic-free packaging, at a per-load premium. Both clean; the choice is ritual (pour) versus convenience (pop)."),
       { type: "product", slug: "ecover-laundry-liquid" },
       { type: "product", slug: "dropps-laundry-pods" },
       { type: "h2", text: "The honest limit: tough stains" },

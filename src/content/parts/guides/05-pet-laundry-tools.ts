@@ -38,7 +38,7 @@
     { type: "h2", text: "The gasket is the trap" },
     P("Front-loaders build biofilm in the door gasket's folds and the detergent drawer. Wipe the gasket dry after each cycle — the single highest-leverage habit for musty machines."),
     { type: "h2", text: "Run a monthly clean cycle" },
-    P("A wash-machine cleaner (e.g. affresh) or hot empty cycle with the machine's self-clean setting removes soap scum and odour. One tablet or scoop, monthly, is the honest rhythm."),
+    P("A washer cleaner such as affresh, run in the empty drum on the Clean Washer cycle or a hot cycle, removes the residue behind most washer smells. affresh suggests monthly or every 30 washes."),
     { type: "h2", text: "Descale by water hardness" },
     P("Hard-water homes add calcium scale the soap builds on top of. A descaling clean every quarter complements the monthly cycle."),
     { type: "product", slug: "affresh-washer-cleaner" },
