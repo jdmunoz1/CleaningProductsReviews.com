@@ -307,7 +307,7 @@ export const products: Product[] = [
       "Pro-style cleaning head for a wider swath on carpet",
       "Uses the same cleaning method premium rental machines use",
       "Separate tanks keep clean and dirty water truly apart",
-      "StainTraps handheld tools for spots and upholstery",
+      "Motorised upholstery tool sold separately",
       "Best for occasional deep cleaning of whole carpets",
     ],
     ["deep carpet cleaning", "pet stains", "high-traffic carpet", "whole rooms"],
@@ -674,8 +674,8 @@ export const products: Product[] = [
     "Liquid plus gel drain cleaner that clings to clogs and dissolves gunk.",
     "chemical drain cleaner",
     [
-      "Bleach-powered liquid clears organic clogs and deredolorizes traps",
-      "Gel-tube delivery reaches deep into the pipe",
+      "Bleach-and-lye gel clears organic clogs and freshens the trap",
+      "Thick gel cuts through standing water to reach the clog",
       "Works on hair, soap scum and food build-up",
       "Trusted drain-care brand from the Clorox family",
       "Includes a freshness lift on slow-running drains",
@@ -701,7 +701,7 @@ export const products: Product[] = [
     "Economical routine care — check the pack price.",
   ),
   p("lysol-toilet-bowl-cleaner", "Lysol Toilet Bowl Cleaner", "Lysol", "toilet-cleaners",
-    "Bleach-powered deep cleaner for the bowl, rim and under the lip.",
+    "Thick-cling toilet bowl cleaner, sold in acid and bleach formulas.",
     "toilet bowl cleaner",
     [
       "Disinfecting clean with bleach and bleach-free formulas",
