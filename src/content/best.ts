@@ -112,7 +112,7 @@ export const bestLists: BestList[] = [
     {
       productSlug: "miele-complete-c3",
       tag: "Best premium",
-      blurb: [P("Miele's C3 is the authority on hard floors and the benchmark for quiet operation. A premium, proudly-Swedish-Japanese design with 12 power settings and sealed HEPA filtering — the flagship canister for those who'll pay for capability. If you own hardwood, this is the machine.")],
+      blurb: [P("Miele's C3 is a benchmark canister for hard floors. A premium German bagged design with adjustable suction and a sealed system with HEPA AirClean filtering on many models — the flagship canister for those who'll pay for capability. If you own hardwood, this is the machine.")],
       pros: ["Superb on hard floors", "Sealed HEPA filtration", "12 power settings", "Long-reach, quiet design"],
       cons: ["Most expensive in its class", "Bagged system costs over time", "Heavy"],
     },
@@ -781,7 +781,7 @@ export const bestLists: BestList[] = [
     {
       productSlug: "force-of-nature",
       tag: "Best for plastic reduction",
-      blurb: [P("Force of Nature generates its own multi-purpose cleaner from water, salt and vinegar — replacing the plastic bottle stream of a whole shelf with one small countertop device. It's the most effective way to reduce cleaner plastic without sacrificing cleaning power.")],
+      blurb: [P("Force of Nature generates its own multi-purpose cleaner from water, salt and vinegar — replacing the plastic bottle stream of a whole shelf with one small countertop device. Its solution is an EPA-registered disinfectant for hard, non-porous surfaces, and each bottle stays effective for 14 days.")],
       pros: ["Dramatic plastic cut", "Real multi-purpose results", "EPA-registered active", "Refillable capsules"],
       cons: ["Countertop footprint", "Batch-brew time", "Not for deep stains"],
     },
@@ -808,7 +808,7 @@ export const bestLists: BestList[] = [
   methodology: [P("We compared the leading eco cleaning systems on efficacy, plastic lifecycle and refill economics using manufacturer disclosures, regulatory registration where applicable, and owner feedback. No lab testing was performed by our team.")],
   faqs: [
     { q: "Do eco cleaners work as well as mainstream?", a: "For everyday cleaning, yes — many match or outperform generic sprays. Heavy-restoration jobs still need specialist chemistry (used consciously)." },
-    { q: "Is Force of Nature worth the cost?", a: "If you actively replace several monthly bottles, the device pays back in under a year on refill economics alone." },
+    { q: "Is Force of Nature worth the cost?", a: "It depends on how many bottled sprays it replaces. Compare the current capsule price with what you buy now, and remember each batch lasts 14 days." },
     { q: "Can one eco system replace all cleaners?", a: "Most homes shrink to 2–3 tools: a concentrate for all-purpose/glass, a paste for restoration, and a dedicated product for pet or disinfecting needs." },
   ],
 },
@@ -1637,7 +1637,7 @@ export const bestLists: BestList[] = [
     {
       productSlug: "scrub-daddy",
       tag: "Best temperature-smart scrub sponge",
-      blurb: [P("Scrub Daddy's texture turns firm in cold water and soft in warm, cleaning pots and pans without scratches — the smiley-face sponge with real scrubbing corners and a long-lasting build.")],
+      blurb: [P("Scrub Daddy's texture turns firm in cold water and soft in warm, and Scrub Daddy says it tested scratch-free on many surfaces. The smile cleans both sides of a utensil, and it goes on the dishwasher's top rack.")],
       pros: ["Temperature-reactive texture", "Scrubbing corners", "Non-scratch on pans", "Long-wearing, washable"],
       cons: ["Not for delicate silver", "Abrasiveness real on some finishes"],
     },

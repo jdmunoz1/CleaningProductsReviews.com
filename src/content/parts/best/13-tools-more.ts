@@ -57,7 +57,7 @@
     {
       productSlug: "scrub-daddy",
       tag: "Best temperature-smart scrub sponge",
-      blurb: [P("Scrub Daddy's texture turns firm in cold water and soft in warm, cleaning pots and pans without scratches — the smiley-face sponge with real scrubbing corners and a long-lasting build.")],
+      blurb: [P("Scrub Daddy's texture turns firm in cold water and soft in warm, and Scrub Daddy says it tested scratch-free on many surfaces. The smile cleans both sides of a utensil, and it goes on the dishwasher's top rack.")],
       pros: ["Temperature-reactive texture", "Scrubbing corners", "Non-scratch on pans", "Long-wearing, washable"],
       cons: ["Not for delicate silver", "Abrasiveness real on some finishes"],
     },

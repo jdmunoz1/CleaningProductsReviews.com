@@ -109,7 +109,7 @@
     {
       productSlug: "miele-complete-c3",
       tag: "Best premium",
-      blurb: [P("Miele's C3 is the authority on hard floors and the benchmark for quiet operation. A premium, proudly-Swedish-Japanese design with 12 power settings and sealed HEPA filtering — the flagship canister for those who'll pay for capability. If you own hardwood, this is the machine.")],
+      blurb: [P("Miele's C3 is a benchmark canister for hard floors. A premium German bagged design with adjustable suction and a sealed system with HEPA AirClean filtering on many models — the flagship canister for those who'll pay for capability. If you own hardwood, this is the machine.")],
       pros: ["Superb on hard floors", "Sealed HEPA filtration", "12 power settings", "Long-reach, quiet design"],
       cons: ["Most expensive in its class", "Bagged system costs over time", "Heavy"],
     },

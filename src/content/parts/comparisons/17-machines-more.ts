@@ -18,7 +18,7 @@
     { feature: "Price", a: "Value tier", b: "Premium tier" },
   ],
   differences: [P("Both glide and reach on hard floors — the difference is format. Eureka is bagless: empty the dust cup, wash the foam filters, no recurring cost but filter care. Miele is bagged: seal the dust away, buy bags over time, enjoy the quiet premium quality. Each is exactly what it intends to be.")],
-  performance: [P("On hardwood, tile and under furniture, both clean well — the canister design is the shared strength. Miele's premium edge is its sealed HEPA filtration and adjustable suction across 12 settings; Eureka's edge is no bags to buy and a far more accessible price.")],
+  performance: [P("On hardwood, tile and under furniture, both clean well — the canister design is the shared strength. Miele's premium edge is its sealed bagged system with HEPA AirClean filtering on many models and adjustable suction; Eureka's edge is no bags to buy and a far more accessible price.")],
   maintenance: [P("The bag-vs-bagless trade decides the routine. Eureka: empty the dust cup and wash the foam filters now and then. Miele: replace sealed bags, which contain the dust neatly but cost over time. Both are simple; the spending style differs.")],
   useCases: [P("The allergy-conscious hardwood home that wants maximum quality and is prepared to buy bags: Miele. The value-first apartment or hard-floor home that wants canister reach without the premium: Eureka. Neither is wrong — they serve different budgets.")],
   winnerByCategory: [
@@ -28,10 +28,10 @@
     { category: "Quietness", winner: "b", note: "Premium engineering." },
     { category: "Budget value", winner: "a", note: "Clear price advantage." },
   ],
-  verdict: [P("The value pick is Eureka — canister reach at a fraction of the price, with no bags to buy. The premium pick is Miele — sealed HEPA, 12 settings and bagged cleanliness for households that will buy bags for quieter, allergy-grade cleaning. If budget leads, Eureka; if filtration and longevity of a premium name lead, Miele.")],
+  verdict: [P("The value pick is Eureka — canister reach at a fraction of the price, with no bags to buy. The premium pick is Miele — a sealed bagged system with HEPA filtering for households that will buy bags for allergy-conscious cleaning. If budget leads, Eureka; if filtration and longevity of a premium name lead, Miele.")],
   faqs: [
     { q: "Is Eureka a real alternative to Miele?", a: "As a value canister, yes — it shares the format's hard-floor reach at a fraction of the price; it's just not a premium-filtration flagship." },
-    { q: "Which is quieter?", a: "Miele — premium dampened engineering is one of its core strengths." },
+    { q: "Which is quieter?", a: "Neither publishes a figure we can compare like for like. Several C3 models list Miele's Silence System." },
     { q: "Bagged or bagless?", a: "Choose bagless (Eureka) to avoid recurring cost with filter care; choose bagged (Miele) to contain dust neatly and pay per bag." },
   ],
 },

@@ -12,7 +12,7 @@
     {
       productSlug: "force-of-nature",
       tag: "Best for plastic reduction",
-      blurb: [P("Force of Nature generates its own multi-purpose cleaner from water, salt and vinegar — replacing the plastic bottle stream of a whole shelf with one small countertop device. It's the most effective way to reduce cleaner plastic without sacrificing cleaning power.")],
+      blurb: [P("Force of Nature generates its own multi-purpose cleaner from water, salt and vinegar — replacing the plastic bottle stream of a whole shelf with one small countertop device. Its solution is an EPA-registered disinfectant for hard, non-porous surfaces, and each bottle stays effective for 14 days.")],
       pros: ["Dramatic plastic cut", "Real multi-purpose results", "EPA-registered active", "Refillable capsules"],
       cons: ["Countertop footprint", "Batch-brew time", "Not for deep stains"],
     },
@@ -39,7 +39,7 @@
   methodology: [P("We compared the leading eco cleaning systems on efficacy, plastic lifecycle and refill economics using manufacturer disclosures, regulatory registration where applicable, and owner feedback. No lab testing was performed by our team.")],
   faqs: [
     { q: "Do eco cleaners work as well as mainstream?", a: "For everyday cleaning, yes — many match or outperform generic sprays. Heavy-restoration jobs still need specialist chemistry (used consciously)." },
-    { q: "Is Force of Nature worth the cost?", a: "If you actively replace several monthly bottles, the device pays back in under a year on refill economics alone." },
+    { q: "Is Force of Nature worth the cost?", a: "It depends on how many bottled sprays it replaces. Compare the current capsule price with what you buy now, and remember each batch lasts 14 days." },
     { q: "Can one eco system replace all cleaners?", a: "Most homes shrink to 2–3 tools: a concentrate for all-purpose/glass, a paste for restoration, and a dedicated product for pet or disinfecting needs." },
   ],
 },

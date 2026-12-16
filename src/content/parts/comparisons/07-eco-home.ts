@@ -25,7 +25,7 @@
     P("Both handle everyday kitchen and home grime. Branch Basics leans on correct dilution and dwell; Force of Nature's generated cleaner is a capable multi-purpose and degreaser for daily soiling."),
   ],
   maintenance: [
-    P("Branch Basics: keep a refill jug and dilution bottles clean. Force of Nature: replace capsules periodically and run the device — a real, if small, maintenance habit."),
+    P("Branch Basics: keep a refill jug and dilution bottles clean. Force of Nature: run a new capsule whenever a bottle runs out or reaches 14 days old — a real, if small, habit."),
   ],
   useCases: [
     P("Branch Basics suits the cupboard-shrinker who wants one low-tox answer fast. Force of Nature suits the maximal-plastic-cutter who will happily run a device to replace many bottles."),

@@ -91,14 +91,14 @@
   slug: "bona-premium-spray-mop",
   standfirst: "The refillable spray mop purpose-built for hardwood — Bona's no-bucket approach to daily glossy floors.",
   overview: [
-    P("Bona Premium Spray Mop is exactly what its name promises: a refillable spray mop whose built-in sprayer feeds cleaner onto the floor as you glide a machine-washable microfiber pad beneath it. It's the no-bucket, no-pre-feed way to mop hardwood, laminate and sealed tile — a quick daily pass that protects fine wood without pooling water."),
+    P("Bona Premium Spray Mop is exactly what its name promises: a refillable spray mop whose built-in sprayer feeds cleaner onto the floor as you glide a machine-washable microfiber pad beneath it. It's the no-bucket way to mop polyurethane-finished hardwood: a quick daily pass without pooling water. Bona sells a separate hard-surface version for tile, stone and laminate."),
     P("This assessment is research-based from the brand's wood-care heritage and owner feedback; our team has not lab-tested this unit."),
   ],
   whoFor: [P("Hardwood and fine-wood homes where heavy-water mopping is a risk, and anyone who wants a fast daily-mop loop without hauling a bucket.")],
   keyFeatures: [UL([
     "Built-in refillable sprayer feeds cleaner as you mop",
     "Machine-washable microfiber pad — minimal product use",
-    "Wide flat head suits hardwood, laminate, tile and stone",
+    "Hardwood version: unwaxed, unoiled, polyurethane-finished wood",
     "Trusted wood-care brand with a dedicated floor system",
     "No bucket, no pre-soaking — spray, glide, done",
   ])],
@@ -111,7 +111,7 @@
   faqs: [
     { q: "Is the Bona spray mop safe on hardwood?", a: "Yes for sealed and finished hardwood — it's designed for exactly that, with the cleaner sprayed sparingly onto the floor." },
     { q: "Does it replace a bucket mop?", a: "For daily maintenance yes; for deep spring cleans a bucket-and-spin or extraction pass is still the move." },
-    { q: "What floors is it for?", a: "Hardwood, laminate, tile and stone that are sealed; not for unsealed or waxed wood." },
+    { q: "What floors is it for?", a: "The hardwood version is for unwaxed, unoiled, polyurethane-finished wood floors. For tile, stone or laminate, Bona sells a hard-surface version." },
   ],
   verdict: [P("The right daily mop for hardwood homes: a built-in sprayer and washable pad that protect the floor while making the chore quick.")],
   researchNote: "Research-based review from public manufacturer information. No independent lab testing performed.",

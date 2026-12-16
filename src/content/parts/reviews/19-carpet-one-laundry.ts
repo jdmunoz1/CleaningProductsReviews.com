@@ -42,7 +42,7 @@
     "Fragrant fresh scent for daily loads",
     "Large jug lasts many loads",
   ])],
-  strengths: [P("Odour-first development is the newer ground: towels and sports wear that 'smell clean but reek as they dry' are the exact problem this formula targets."), P("Brodite HE usability means no washer worry.")],
+  strengths: [P("Odour-first development is the newer ground: towels and sports wear that 'smell clean but reek as they dry' are the exact problem this formula targets."), P("It's made for HE washers, and works in standard machines too.")],
   weaknesses: [P("Sensitive skins may prefer fragrance-free; and true stain hobbyists still pretreat with a dedicated spray.")],
   value: [P("Premium mainstream pricing, justified by the volume of work it does for busy households.")],
   pros: ["Odour removal focus", "HE-safe", "Stain enzymes", "Widespread availability"],
