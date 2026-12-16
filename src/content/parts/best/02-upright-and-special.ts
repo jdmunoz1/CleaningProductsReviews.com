@@ -154,8 +154,8 @@
     {
       productSlug: "roborock-q-revo",
       tag: "Best robot for pet hair",
-      blurb: [P("A robot that truly holds its own in pet homes needs a tangle-free brush and smart scheduling — the Q Revo brings both plus a mop for the floors pets cross. It earns 'lazy pet-owner' daily runs beautifully.")],
-      pros: ["Auto-empty dock", "Tangled-resistant rollers", "Mop for hard floors", "Daily schedule"],
+      blurb: [P("In a pet home a robot earns its keep by running every day without fuss. The Q Revo empties itself for weeks at a time and mops the hard floors pets cross. It earns 'lazy pet-owner' daily runs beautifully.")],
+      pros: ["Auto-empty dock", "Mops lift on carpet", "Mop for hard floors", "Daily schedule"],
       cons: ["Not for deep carpet", "Setup time", "App reliance"],
     },
     {

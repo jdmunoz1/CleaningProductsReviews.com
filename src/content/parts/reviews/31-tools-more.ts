@@ -7,10 +7,10 @@
   ],
   whoFor: [P("Streak-free-glass households, counter-owning kitchens and anyone who dries surfaces and wants a cloth that cleans and shines in one damp pass.")],
   keyFeatures: [UL([
-    "Ultra-fine weave picks up more per swipe than standard microfiber",
-    "Water-only deep cleaning — no polish streaks or solvent residue",
-    "Wet-use cleaning and dry-use dusting in the same cloth",
-    "Machine-washable, reusable long-term",
+    "Used damp with warm water and wrung out, no spray needed",
+    "For counters, glass, metal, marble and walls",
+    "Rinse and wring out after each use",
+    "Machine wash up to 140F; no fabric softener or bleach",
     "Premium cloth pricing",
     "A cross between a glass cloth and a general-purpose wipe",
   ])],
@@ -23,7 +23,7 @@
   faqs: [
     { q: "Does E-Cloth really work with just water?", a: "For glass, counters and appliance fronts, the high-grade weave uses water to lift dirt — the primary mechanism — leaving streak-free results, per manufacturer and owner feedback." },
     { q: "Is it safe on glass?", a: "Yes — it's a common and praised glass-cleaning cloth, pairing with just water for smudge-free shine." },
-    { q: "How do you clean the cloth itself?", a: "Machine-wash and air-dry; the weave refreshes for years of reuse." },
+    { q: "How do you clean the cloth itself?", a: "Rinse it after each use and machine wash it about weekly, up to 140F, with a little detergent. E-Cloth says to skip fabric softener, dryer sheets and bleach." },
   ],
   verdict: [P("The premium microfiber that earns its price — one damp cloth cheaply replaced a spray-and-paper ritual with a streak-free wipe that lasts for years of reuse. If glass and counters matter, it's the cloth upgrade worth making.")],
   researchNote: "Research-based review from public manufacturer information and owner feedback. No independent lab testing performed.",

@@ -292,8 +292,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "roborock-q-revo",
       tag: "Best robot for pet hair",
-      blurb: [P("A robot that truly holds its own in pet homes needs a tangle-free brush and smart scheduling — the Q Revo brings both plus a mop for the floors pets cross. It earns 'lazy pet-owner' daily runs beautifully.")],
-      pros: ["Auto-empty dock", "Tangled-resistant rollers", "Mop for hard floors", "Daily schedule"],
+      blurb: [P("In a pet home a robot earns its keep by running every day without fuss. The Q Revo empties itself for weeks at a time and mops the hard floors pets cross. It earns 'lazy pet-owner' daily runs beautifully.")],
+      pros: ["Auto-empty dock", "Mops lift on carpet", "Mop for hard floors", "Daily schedule"],
       cons: ["Not for deep carpet", "Setup time", "App reliance"],
     },
     {
@@ -1516,8 +1516,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "chom-chom-roller",
       tag: "Best for fabric & furniture",
-      blurb: [P("The reusable roller replaces sticky sheets with rubber that grabs sofa, car-seat and bedding fur — and its built-in base collects the fur. The best all-round pet hair tool for fabric-heavy homes.")],
-      pros: ["Reusable, no refill cost", "Portable for sofa and car", "Lifts dander, not just visible fur"],
+      blurb: [P("The reusable roller replaces sticky sheets: rolling it back and forth pulls sofa, car-seat and bedding fur into a compartment you empty. The best all-round pet hair tool for fabric-heavy homes.")],
+      pros: ["Reusable, no refill cost", "Portable for sofa and car", "Closed hair compartment"],
       cons: ["Manual rhythm", "Not a floor vacuum"],
     },
     {
@@ -1554,8 +1554,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "angry-orange",
       tag: "Best overall odour eliminator",
-      blurb: [P("A concentrated citrus neutraliser that deodorises and spot-cleans, sold as the bargain price-per-dose favourite — the strongest all-round pick for general pet smells.")],
-      pros: ["Fresh citrus scent", "Concentrated value", "Odour + stain dual role"],
+      blurb: [P("A concentrated citrus odour eliminator that makes about a gallon of spray from an 8 oz bottle — the strongest all-round pick for general pet smells.")],
+      pros: ["Fresh citrus scent", "Concentrated value", "Simple spray-bottle mix"],
       cons: ["Not an enzyme digester", "Fragrance preference"],
     },
     {

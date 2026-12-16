@@ -12,8 +12,8 @@
     {
       productSlug: "chom-chom-roller",
       tag: "Best for fabric & furniture",
-      blurb: [P("The reusable roller replaces sticky sheets with rubber that grabs sofa, car-seat and bedding fur — and its built-in base collects the fur. The best all-round pet hair tool for fabric-heavy homes.")],
-      pros: ["Reusable, no refill cost", "Portable for sofa and car", "Lifts dander, not just visible fur"],
+      blurb: [P("The reusable roller replaces sticky sheets: rolling it back and forth pulls sofa, car-seat and bedding fur into a compartment you empty. The best all-round pet hair tool for fabric-heavy homes.")],
+      pros: ["Reusable, no refill cost", "Portable for sofa and car", "Closed hair compartment"],
       cons: ["Manual rhythm", "Not a floor vacuum"],
     },
     {
@@ -50,8 +50,8 @@
     {
       productSlug: "angry-orange",
       tag: "Best overall odour eliminator",
-      blurb: [P("A concentrated citrus neutraliser that deodorises and spot-cleans, sold as the bargain price-per-dose favourite — the strongest all-round pick for general pet smells.")],
-      pros: ["Fresh citrus scent", "Concentrated value", "Odour + stain dual role"],
+      blurb: [P("A concentrated citrus odour eliminator that makes about a gallon of spray from an 8 oz bottle — the strongest all-round pick for general pet smells.")],
+      pros: ["Fresh citrus scent", "Concentrated value", "Simple spray-bottle mix"],
       cons: ["Not an enzyme digester", "Fragrance preference"],
     },
     {

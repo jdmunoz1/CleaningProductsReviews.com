@@ -943,33 +943,33 @@ export const comparisons: Comparison[] = [
 {
   slug: "chom-chom-vs-furemover",
   title: "ChomChom Roller vs FURemover",
-  description: "Two rubber tools, two different grips — which pet hair removal method suits your home.",
-  metaDescription: "ChomChom Roller vs FURemover — two rubber pet hair removal tools compared on fabric vs carpet grip, cost and ease.",
+  description: "Two reusable tools, two different grips: which pet hair removal method suits your home.",
+  metaDescription: "ChomChom Roller vs FURemover: two reusable pet hair removal tools compared on fabric vs carpet grip, cost and ease.",
   category: "pet-hair-removal-tools",
-  a: { label: "ChomChom Roller", productSlug: "chom-chom-roller", kind: "reusable rubber roller for fabric" },
+  a: { label: "ChomChom Roller", productSlug: "chom-chom-roller", kind: "reusable static roller for fabric" },
   b: { label: "FURemover", productSlug: "furemover", kind: "rubber-bristle brush for carpet" },
   intro: [
-    P("Both are rubber-based, power-free pet hair tools with loyal followings — but they map to different surfaces. ChomChom is a fabric roller for sofas, beds and car seats; FURemover is a bristle brush for carpet and rugs. The honest question is which surface you actually fight: furniture or flooring."),
+    P("Both are reusable, power-free pet hair tools with loyal followings — but they map to different surfaces. ChomChom is a fabric roller for sofas, beds and car seats; FURemover is a bristle brush for carpet and rugs. The honest question is which surface you actually fight: furniture or flooring."),
     P("No fur was measured in a lab by our team; the comparison is research-based."),
   ],
   table: [
     { feature: "Surface speciality", a: "Fabric & furniture", b: "Carpet & rugs" },
-    { feature: "Grip style", a: "Rubber roller", b: "Rubber bristles" },
+    { feature: "Grip style", a: "Static roller", b: "Rubber bristles" },
     { feature: "Car seat fit", a: "Yes", b: "Yes" },
     { feature: "Carpet pile reach", a: "Moderate", b: "Deeper" },
     { feature: "Cost format", a: "One mid-price tool", b: "One cheap tool" },
   ],
   differences: [
-    P("ChomChom wins on fabric and portability: its rubber roller plus built-in base is built for sofas, beds and car seats, making it the everyday tool. FURemover wins on carpet: bristles dig into the pile where the roller glides over."),
+    P("ChomChom wins on fabric and portability: its static roller and closed hair compartment are built for sofas, beds and car seats, making it the everyday tool. FURemover wins on carpet: bristles dig into the pile where the roller glides over."),
   ],
   performance: [
     P("On sofas and upholstery, the roller grips and collects visibly — the base sweeps fur away. On carpet and rugs, the bristle brush outperforms: it reaches fur wedged into the pile that the roller can't quite pull."),
   ],
   maintenance: [
-    P("Both are low-maintenance: empty the trap/roller base over a bin and occasionally rinse the rubber. There are no filters to buy, no cords, no batteries."),
+    P("Both are low-maintenance: empty ChomChom's compartment over a bin and rinse FURemover's bristles now and then. There are no filters to buy, no cords, no batteries."),
   ],
   useCases: [
-    P("Research and owner feedback converges on a common pattern: households with pets keep a rubber tool for fabric and a vacuum for floors — and the choice between these two is really about which soft surface sheds the most."),
+    P("Research and owner feedback converges on a common pattern: households with pets keep a reusable tool for fabric and a vacuum for floors — and the choice between these two is really about which soft surface sheds the most."),
   ],
   winnerByCategory: [
     { category: "Fabric furniture", winner: "a", note: "Roller grips." },
@@ -995,7 +995,7 @@ export const comparisons: Comparison[] = [
   a: { label: "Angry Orange", productSlug: "angry-orange", kind: "citrus odour eliminator + spotter" },
   b: { label: "Nature's Miracle", productSlug: "natures-miracle", kind: "enzyme urine digester" },
   intro: [
-    P("Two genuinely different approaches to the same mess: Angry Orange neutralises odour and spots with a citrus scent people love; Nature's Miracle digests urine residue with enzymes. The best choice depends on whether the problem is smell or residue."),
+    P("Two genuinely different approaches to the same mess: Angry Orange neutralises odour with a citrus scent people love; Nature's Miracle digests urine residue with enzymes. The best choice depends on whether the problem is smell or residue."),
     P("No stains were cleaned in a lab by our team; the comparison is research-based."),
   ],
   table: [

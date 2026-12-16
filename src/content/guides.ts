@@ -579,8 +579,8 @@ export const guides: Guide[] = [
     P("Pet hair on fabric is a mechanical problem, and treating it with chemistry or suction alone misses the point. Fur embeds in weave, and the fastest honest removal uses friction — rubber that grabs it — combined with the vacuum for the volume pass. This is the routine."),
   ],
   body: [
-    { type: "h2", text: "Rubber beats sticky" },
-    P("Sticky rollers lose tack, waste and rebuy forever. Rubber-based tools (ChomChom, FURemover) grab fur and dander with friction and are reusable — the long-run better buy for any shedding household."),
+    { type: "h2", text: "Reusable beats sticky" },
+    P("Sticky rollers lose tack, waste and rebuy forever. Reusable tools like ChomChom (a static roller) and FURemover (a rubber-bristle brush) lift fur without refills — the long-run better buy for any shedding household."),
     { type: "callout", tone: "tip", title: "Do sofa + bed first", text: "Hit the fabric surfaces before floors, so shed fur doesn't re-deposit." },
     { type: "h2", text: "The swipe rhythm" },
     P("Short, firm strokes on the weave lift fur; continuous motion builds heat and grab. For woven or pile surfaces, work in one direction against the pile — fur releases."),
