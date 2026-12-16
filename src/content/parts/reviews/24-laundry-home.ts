@@ -154,7 +154,7 @@
   keyFeatures: [UL([
     "Pre-measured pods end overdosing and waste",
     "Plant-based, no dyes or phosphates",
-    "Plastic-free packaging and pod casing",
+    "Recyclable paperboard packaging and water-soluble PVA film",
     "No-mess dosing for every load",
     "Direct-to-consumer brand",
     "Fragrance and free-and-clear variants exist",

@@ -645,10 +645,10 @@ export const bestLists: BestList[] = [
   picks: [
     {
       productSlug: "scrubbing-bubbles-bathroom-grinder",
-      tag: "Best for daily maintenance",
-      blurb: [P("Scrubbing Bubbles Grime Fighter is the daily-spray habit: post-shower application stops soap and mineral film from building in the first place. Homes willing to spray every shower genuinely cut their weekly scrubbing.")],
-      pros: ["True prevention with daily use", "Fast 30-second routine", "Glass-safe", "Pleasant scent"],
-      cons: ["Only works with discipline", "Doesn't rescue existing scum", "Residual film if over-applied"],
+      tag: "Best foaming weekly cleaner",
+      blurb: [P("Scrubbing Bubbles Grime Fighter is a foaming aerosol that clings to shower walls and screens while it loosens soap scum, and it disinfects hard surfaces if you leave it wet for 5 minutes. It's the weekly clean that a daily spray then keeps on top of.")],
+      pros: ["Foam clings to vertical surfaces", "Cleans and disinfects", "Glass-safe", "Widely available"],
+      cons: ["Not for acrylic", "5-minute wait to disinfect", "Aerosol can"],
     },
     {
       productSlug: "bar-keepers-friend",
