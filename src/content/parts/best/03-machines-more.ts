@@ -33,8 +33,8 @@
     {
       productSlug: "hoover-power-scrub-deluxe",
       tag: "Best value",
-      blurb: [P("Hoover's Power Scrub Deluxe brings five-way SpinScrub agitation and a large tank to a value price — the affordable workhorse for high-traffic carpet and landlords prepping rentals. You trade heat and premium build for solid, repeatable cleaning at a friendlier outlay.")],
-      pros: ["SpinScrub agitation", "Large tank capacity", "Auto-mix accuracy", "Great price"],
+      blurb: [P("Hoover's Power Scrub Deluxe brings SpinScrub brushes, automatic mixing and HeatForce warm-air drying to a value price. It's the affordable workhorse for high-traffic carpet and landlords prepping rentals. You trade heated cleaning water and premium build for solid, repeatable cleaning at a friendlier outlay.")],
+      pros: ["SpinScrub agitation", "HeatForce drying", "Auto-mix accuracy", "Great price"],
       cons: ["No heated solution", "Longer drying in humidity", "Mid-tier build"],
     },
     {
@@ -79,9 +79,9 @@
     {
       productSlug: "hoover-spotclean",
       tag: "Best value",
-      blurb: [P("The SpotClean brings portable extraction to a budget price: light, simple, and fine for households whose accidents are occasional rather than constant. It's the cheapest honest way into the category.")],
-      pros: ["Affordable", "Light and portable", "Carpet+upholstery coverage", "Easy controls"],
-      cons: ["No heat assist", "Small tanks", "Best on small spots"],
+      blurb: [P("The Hoover Spotless brings portable extraction to a budget price: under 9 lb, a hose that flushes itself clean, and fine for households whose accidents are occasional rather than constant. It's the cheapest honest way into the category.")],
+      pros: ["Affordable", "Under 9 lb", "Self-cleaning hose", "Carpet+upholstery coverage"],
+      cons: ["No heat assist", "Short cord", "Best on small spots"],
     },
   ],
   buyingGuide: [

@@ -19,8 +19,8 @@
     {
       productSlug: "hoover-windtunnel",
       tag: "Best value",
-      blurb: [P("Hoover's WindTunnel brings tri-channel suction and HEPA media to a value price, with two genuinely useful onboard tools. For homes that want a dependable upright without the premium badge, it delivers consistently.")],
-      pros: ["Strong suction for the price", "HEPA media filter", "Onboard tools included", "Easy bin emptying"],
+      blurb: [P("Hoover's WindTunnel 3 brings three-channel suction, a carbon HEPA secondary filter and a 40 ft cord to a value price. For homes that want a dependable upright without the premium badge, it delivers consistently.")],
+      pros: ["Strong suction for the price", "Carbon HEPA filter", "40 ft cord", "Bottom-release dirt cup"],
       cons: ["No lift-away portability", "Mid-range build", "Smaller bin capacity"],
     },
     {

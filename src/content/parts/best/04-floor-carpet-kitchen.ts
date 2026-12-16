@@ -168,7 +168,7 @@
     {
       productSlug: "method-daily-shower",
       tag: "Best eco daily spray",
-      blurb: [P("Method's Daily Shower brings plant-derived, biodegradable cleaning to the daily-spray ritual — a genuinely nice-smelling option that keeps soap scum from settling while staying gentle on the shower and the conscience.")],
+      blurb: [P("Method's Daily Shower brings plant- and mineral-derived cleaning ingredients to the daily-spray ritual. Spray after showering with no rinsing or wiping, and soap scum settles more slowly. Keep it off shower curtains.")],
       pros: ["Eco plant-derived formula", "Pleasant scent", "Daily prevention", "Cruelty-free"],
       cons: ["Less aggressive on build-up", "Method scent preference"],
     },

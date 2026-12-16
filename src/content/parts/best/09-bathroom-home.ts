@@ -12,9 +12,9 @@
     {
       productSlug: "kaboom-shower-tub-tile",
       tag: "Best foaming all-rounder",
-      blurb: [P("Kaboom's foam clings to vertical shower walls and tubs while it cuts soap scum and grime, then rinses clean. It's the reliable weekly cleaner for the full tub-and-tile pass.")],
-      pros: ["Foam clings to walls", "Cuts soap scum", "Quick rinse-off", "Shiny finish"],
-      cons: ["Not a mold rescuer", "Rinse well, ventilate"],
+      blurb: [P("Kaboom's foam clings to vertical shower walls and tubs while it cuts soap scum and grime. Leave it 3 minutes, then wipe. It's the reliable weekly cleaner for the full tub-and-tile pass, as long as your shower isn't natural stone.")],
+      pros: ["Foam clings to walls", "Cuts soap scum", "3-minute dwell", "No chlorine bleach"],
+      cons: ["Not a mold remover", "Not for natural stone"],
     },
     {
       productSlug: "tilex-mold-mildew",
@@ -57,9 +57,9 @@
     {
       productSlug: "clr-calcium-lime-rust",
       tag: "Best multi-surface descaler",
-      blurb: [P("CLR dissolves calcium, lime and rust on metal, ceramic and glass — showerheads, faucets and kettles included. It's the generalist that actually removes deposits, not just film.")],
+      blurb: [P("CLR dissolves calcium, lime and rust on chrome, stainless steel, glass and porcelain, and descales drip coffee makers and dishwashers too. Dilute it 50/50, leave it no more than 2 minutes and rinse. It's the generalist that actually removes deposits, not just film.")],
       pros: ["Removes real deposits", "Multi-surface", "Pour/soak value", "Restores flow"],
-      cons: ["Acid — check surfaces", "Needs gloves & ventilation"],
+      cons: ["No stone, brass or aluminium", "2-minute limit"],
     },
     {
       productSlug: "lime-a-way",
@@ -83,7 +83,7 @@
   ],
   methodology: [P("We compared limescale removers on deposit-dissolving, surface reach, format and safety using manufacturer documentation and owner feedback. No laboratory testing was performed by our team.")],
   faqs: [
-    { q: "Do limescale removers work on rust?", a: "CLR's rust-dissolving chemistry handles real rust marks on most metals — always check the label for surface suitability first." },
+    { q: "Do limescale removers work on rust?", a: "CLR dissolves rust stains on chrome, stainless steel, porcelain and glass. It rules out brass, copper, aluminium, galvanised metal and cast iron, so check the surface first." },
     { q: "Can I use them on natural stone?", a: "No — acid-based descalers etch marble, travertine and limestone. Use pH-neutral stone-safe products there." },
     { q: "How do I descale a showerhead?", a: "Soak it (often by tying a bag of solution around the head) for the label's dwell time, then rinse — mineral deposits dissolve back to full flow." },
   ],

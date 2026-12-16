@@ -116,9 +116,9 @@
     {
       productSlug: "eureka-whirlwind-canister",
       tag: "Best value reach",
-      blurb: [P("Eureka's WhirlWind brings canister reach to hard floors, apartments and under-furniture duty at a fraction of premium pricing — a telescopic wand, lightweight glide and bagless tilt-emptying for the value-first household.")],
-      pros: ["Telescopic wand reach", "Lightweight glide", "Bagless tilt-emptying", "Value price"],
-      cons: ["Body to pull", "Bagless filter care"],
+      blurb: [P("Eureka's WhirlWind brings canister reach to hard floors, apartments and under-furniture duty at a fraction of premium pricing — a telescoping wand, an 8.2 lb body and a cord that rewinds itself for the value-first household.")],
+      pros: ["Telescopic wand reach", "8.2 lb canister", "Auto cord rewind", "Value price"],
+      cons: ["Body to pull", "No brushroll for thick carpet"],
     },
   ],
   buyingGuide: [

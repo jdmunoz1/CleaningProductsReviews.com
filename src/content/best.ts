@@ -119,9 +119,9 @@ export const bestLists: BestList[] = [
     {
       productSlug: "eureka-whirlwind-canister",
       tag: "Best value reach",
-      blurb: [P("Eureka's WhirlWind brings canister reach to hard floors, apartments and under-furniture duty at a fraction of premium pricing — a telescopic wand, lightweight glide and bagless tilt-emptying for the value-first household.")],
-      pros: ["Telescopic wand reach", "Lightweight glide", "Bagless tilt-emptying", "Value price"],
-      cons: ["Body to pull", "Bagless filter care"],
+      blurb: [P("Eureka's WhirlWind brings canister reach to hard floors, apartments and under-furniture duty at a fraction of premium pricing — a telescoping wand, an 8.2 lb body and a cord that rewinds itself for the value-first household.")],
+      pros: ["Telescopic wand reach", "8.2 lb canister", "Auto cord rewind", "Value price"],
+      cons: ["Body to pull", "No brushroll for thick carpet"],
     },
   ],
   buyingGuide: [
@@ -157,8 +157,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "hoover-windtunnel",
       tag: "Best value",
-      blurb: [P("Hoover's WindTunnel brings tri-channel suction and HEPA media to a value price, with two genuinely useful onboard tools. For homes that want a dependable upright without the premium badge, it delivers consistently.")],
-      pros: ["Strong suction for the price", "HEPA media filter", "Onboard tools included", "Easy bin emptying"],
+      blurb: [P("Hoover's WindTunnel 3 brings three-channel suction, a carbon HEPA secondary filter and a 40 ft cord to a value price. For homes that want a dependable upright without the premium badge, it delivers consistently.")],
+      pros: ["Strong suction for the price", "Carbon HEPA filter", "40 ft cord", "Bottom-release dirt cup"],
       cons: ["No lift-away portability", "Mid-range build", "Smaller bin capacity"],
     },
     {
@@ -351,8 +351,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "hoover-power-scrub-deluxe",
       tag: "Best value",
-      blurb: [P("Hoover's Power Scrub Deluxe brings five-way SpinScrub agitation and a large tank to a value price — the affordable workhorse for high-traffic carpet and landlords prepping rentals. You trade heat and premium build for solid, repeatable cleaning at a friendlier outlay.")],
-      pros: ["SpinScrub agitation", "Large tank capacity", "Auto-mix accuracy", "Great price"],
+      blurb: [P("Hoover's Power Scrub Deluxe brings SpinScrub brushes, automatic mixing and HeatForce warm-air drying to a value price. It's the affordable workhorse for high-traffic carpet and landlords prepping rentals. You trade heated cleaning water and premium build for solid, repeatable cleaning at a friendlier outlay.")],
+      pros: ["SpinScrub agitation", "HeatForce drying", "Auto-mix accuracy", "Great price"],
       cons: ["No heated solution", "Longer drying in humidity", "Mid-tier build"],
     },
     {
@@ -397,9 +397,9 @@ export const bestLists: BestList[] = [
     {
       productSlug: "hoover-spotclean",
       tag: "Best value",
-      blurb: [P("The SpotClean brings portable extraction to a budget price: light, simple, and fine for households whose accidents are occasional rather than constant. It's the cheapest honest way into the category.")],
-      pros: ["Affordable", "Light and portable", "Carpet+upholstery coverage", "Easy controls"],
-      cons: ["No heat assist", "Small tanks", "Best on small spots"],
+      blurb: [P("The Hoover Spotless brings portable extraction to a budget price: under 9 lb, a hose that flushes itself clean, and fine for households whose accidents are occasional rather than constant. It's the cheapest honest way into the category.")],
+      pros: ["Affordable", "Under 9 lb", "Self-cleaning hose", "Carpet+upholstery coverage"],
+      cons: ["No heat assist", "Short cord", "Best on small spots"],
     },
   ],
   buyingGuide: [
@@ -667,7 +667,7 @@ export const bestLists: BestList[] = [
     {
       productSlug: "method-daily-shower",
       tag: "Best eco daily spray",
-      blurb: [P("Method's Daily Shower brings plant-derived, biodegradable cleaning to the daily-spray ritual — a genuinely nice-smelling option that keeps soap scum from settling while staying gentle on the shower and the conscience.")],
+      blurb: [P("Method's Daily Shower brings plant- and mineral-derived cleaning ingredients to the daily-spray ritual. Spray after showering with no rinsing or wiping, and soap scum settles more slowly. Keep it off shower curtains.")],
       pros: ["Eco plant-derived formula", "Pleasant scent", "Daily prevention", "Cruelty-free"],
       cons: ["Less aggressive on build-up", "Method scent preference"],
     },
@@ -1292,9 +1292,9 @@ export const bestLists: BestList[] = [
     {
       productSlug: "kaboom-shower-tub-tile",
       tag: "Best foaming all-rounder",
-      blurb: [P("Kaboom's foam clings to vertical shower walls and tubs while it cuts soap scum and grime, then rinses clean. It's the reliable weekly cleaner for the full tub-and-tile pass.")],
-      pros: ["Foam clings to walls", "Cuts soap scum", "Quick rinse-off", "Shiny finish"],
-      cons: ["Not a mold rescuer", "Rinse well, ventilate"],
+      blurb: [P("Kaboom's foam clings to vertical shower walls and tubs while it cuts soap scum and grime. Leave it 3 minutes, then wipe. It's the reliable weekly cleaner for the full tub-and-tile pass, as long as your shower isn't natural stone.")],
+      pros: ["Foam clings to walls", "Cuts soap scum", "3-minute dwell", "No chlorine bleach"],
+      cons: ["Not a mold remover", "Not for natural stone"],
     },
     {
       productSlug: "tilex-mold-mildew",
@@ -1337,9 +1337,9 @@ export const bestLists: BestList[] = [
     {
       productSlug: "clr-calcium-lime-rust",
       tag: "Best multi-surface descaler",
-      blurb: [P("CLR dissolves calcium, lime and rust on metal, ceramic and glass — showerheads, faucets and kettles included. It's the generalist that actually removes deposits, not just film.")],
+      blurb: [P("CLR dissolves calcium, lime and rust on chrome, stainless steel, glass and porcelain, and descales drip coffee makers and dishwashers too. Dilute it 50/50, leave it no more than 2 minutes and rinse. It's the generalist that actually removes deposits, not just film.")],
       pros: ["Removes real deposits", "Multi-surface", "Pour/soak value", "Restores flow"],
-      cons: ["Acid — check surfaces", "Needs gloves & ventilation"],
+      cons: ["No stone, brass or aluminium", "2-minute limit"],
     },
     {
       productSlug: "lime-a-way",
@@ -1363,7 +1363,7 @@ export const bestLists: BestList[] = [
   ],
   methodology: [P("We compared limescale removers on deposit-dissolving, surface reach, format and safety using manufacturer documentation and owner feedback. No laboratory testing was performed by our team.")],
   faqs: [
-    { q: "Do limescale removers work on rust?", a: "CLR's rust-dissolving chemistry handles real rust marks on most metals — always check the label for surface suitability first." },
+    { q: "Do limescale removers work on rust?", a: "CLR dissolves rust stains on chrome, stainless steel, porcelain and glass. It rules out brass, copper, aluminium, galvanised metal and cast iron, so check the surface first." },
     { q: "Can I use them on natural stone?", a: "No — acid-based descalers etch marble, travertine and limestone. Use pH-neutral stone-safe products there." },
     { q: "How do I descale a showerhead?", a: "Soak it (often by tying a bag of solution around the head) for the label's dwell time, then rinse — mineral deposits dissolve back to full flow." },
   ],

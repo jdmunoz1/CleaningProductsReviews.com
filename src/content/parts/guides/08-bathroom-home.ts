@@ -9,7 +9,7 @@
   ],
   body: [
     { type: "h2", text: "The weekly pass: foam, cling, rinse" },
-    P("Foam cleans vertical tile better than thin sprays because it stays put. Spray a foaming cleaner like Kaboom across the walls and tub, let it cling while the chemistry works, then rinse. This single swap removes most of the scrubbing people associate with shower cleaning."),
+    P("Foam cleans vertical tile better than thin sprays because it stays put. Spray a foaming cleaner like Kaboom across the walls and tub, let it cling while the chemistry works (Kaboom's label says 3 minutes for soap scum), then wipe clean. This single swap removes most of the scrubbing people associate with shower cleaning."),
     { type: "h2", text: "The black spots: bleach does what foam can't" },
     P("Mold in grout lines is a growth, not a stain, so it needs killing, not wiping. Use a bleach-based mold and mildew remover like Tilex directly on the affected lines, let it sit per the label, then rinse. Ventilate and wear gloves — bleach chemistry earns its care instructions."),
     { type: "h2", text: "Prevention: dry the room and grout stays clean" },
@@ -39,7 +39,7 @@
     { type: "h2", text: "Know your surfaces first" },
     P("Before any acid product touches anything, check the surface. Natural stone (marble, travertine, limestone), aluminium and specialty coatings are off-limits — acid etches them. Glazed ceramic, glass, chrome and most fixtures are the intended targets. When in doubt, test an inconspicuous spot."),
     { type: "h2", text: "Soak the showerhead" },
-    P("A clogged showerhead isn't a wipe-and-shine problem; it's a deposit problem. Fill a bag with a descaling solution like CLR, tie it around the head so it's submerged, let it sit per the label, then rinse — mineral deposits dissolve back to full flow."),
+    P("A clogged showerhead isn't a wipe-and-shine problem; it's a deposit problem. Remove the head if you can and soak it in a descaler like CLR, mixed 50/50 with warm water. CLR's limit is 2 minutes, so scrub the face with an old toothbrush, rinse, and repeat rather than leaving it to soak."),
     { type: "h2", text: "Spray the film off fixtures" },
     P("For daily shower film on glass, chrome and porcelain, a bathroom-tuned spray like Lime-A-Way wins — spray, let it work briefly, wipe, rinse. It's the fast version of the same acid math for the film that never gets a soak."),
     { type: "h2", text: "Safe handling for acid chemistry" },
