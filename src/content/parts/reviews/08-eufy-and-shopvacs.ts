@@ -81,7 +81,7 @@
   alternatives: ["shopvac-5-gallon", "bissell-little-green", "bissell-steambuddy"],
   faqs: [
     { q: "Which Ryobi batteries work?", a: "The standard ONE+ 18V batteries — the same ones used across the Ryobi range." },
-    { q: "Is it good for car interiors?", a: "Yes, it's the best-in-class quick car vac thanks to portability; just don't expect extraction-grade suction." },
+    { q: "Is it good for car interiors?", a: "Yes, portability makes it handy for quick car cleanups; just don't expect extraction-grade suction." },
     { q: "Can I use it for liquids?", a: "Yes — it switches between wet and dry pickup; empty the tank after messy jobs." },
   ],
   verdict: [P("The most convenient small vac for homeowners already on Ryobi — plenty for spills and car interiors, honest about its limits elsewhere.")],

@@ -729,7 +729,7 @@ export const guides: Guide[] = [
     P("The cardinal rule of carpet stains: blot the spill with a clean cloth, working from the outside in. Rubbing grinds the stain deeper into the pile and spreads its edges. The blot-first technique is the difference between a stain you can handle and one the professional has to."),
     { type: "callout", tone: "warn", title: "Rubbing sets the stain", text: "Blood, coffee, wine — rubbing presses the pigment into the fibres and widens the mark. Blot calmly, from the edges inward." },
     { type: "h2", text: "Match treatment to the stain" },
-    P("Fresh food and coffee stains respond to a foaming spotter like Resolve — spray, let it dwell, blot. Older and mystery stains want a water-based spotter like Folex that lifts without the residue that causes re-soiling. Pet urine is a separate beast entirely: enzymes."),
+    P("Fresh food and coffee stains respond to a household spotter like Resolve — spray, wait five minutes, blot. Older and mystery stains want a water-based spotter like Folex that lifts without the residue that causes re-soiling. Pet urine is a separate beast entirely: enzymes."),
     { type: "product", slug: "resolve-carpet-spot" },
     { type: "product", slug: "folex-instant-carpet-spot" },
     { type: "h2", text: "Pet urine changes everything" },

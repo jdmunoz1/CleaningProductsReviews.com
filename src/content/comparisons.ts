@@ -25,7 +25,7 @@ export const comparisons: Comparison[] = [
   ],
   performance: [
     P("On hard floors the V15's laser reveals dust the eye misses and the HEPA seal means the captured dust stays captured. The Stratos's self-cleaning roll keeps pet-hair work simple, and its main floor-head is lighter on cable and task between room changes."),
-    P("Battery shapes the experience: the V15 ships with two batteries; the Stratos is quieter and easier to store."),
+    P("Battery shapes the experience: check whether your V15 bundle includes a second click-in battery, while the Stratos's MultiFLEX wand folds so it stores in less space."),
   ],
   maintenance: [
     P("The V15's HEPA and filters need periodic washing; the Stratos's self-cleaning roll reduces the most-annoying week-by-week task for pet homes."),
@@ -1200,27 +1200,27 @@ export const comparisons: Comparison[] = [
 {
   slug: "resolve-vs-folex",
   title: "Resolve vs Folex",
-  description: "The two carpet spot removers compared — household foaming spray vs professional water-based spotter.",
+  description: "The two carpet spot removers compared — household spray spotter vs professional water-based spotter.",
   metaDescription: "Resolve vs Folex carpet stain removers compared on fresh stains, old stains, residue and price — which spotter suits your carpet routine.",
   category: "carpet-stain-removers",
-  a: { label: "Resolve Carpet Stain Remover", productSlug: "resolve-carpet-spot", kind: "foaming household spotter" },
+  a: { label: "Resolve Carpet Stain Remover", productSlug: "resolve-carpet-spot", kind: "household spray spotter" },
   b: { label: "Folex Instant Carpet Spot Remover", productSlug: "folex-instant-carpet-spot", kind: "water-based professional spotter" },
   intro: [
-    P("Resolve is what most households reach for first; Folex is what professional carpet cleaners quietly prefer. The difference is the philosophy: Resolve's foaming early-attack for fresh spills versus Folex's water-based, odour-free spotter that lifts without leaving the residue that causes re-soiling. Both earn their place — the question is your stain and your patience."),
+    P("Resolve is what most households reach for first; Folex is what professional carpet cleaners quietly prefer. The difference is the philosophy: Resolve's spray-wait-blot routine for fresh spills versus Folex's water-based, odour-free spotter that lifts without leaving the residue that causes re-soiling. Both earn their place — the question is your stain and your patience."),
     P("No stains were lifted in a lab by our team; the comparison is research-based."),
   ],
   table: [
-    { feature: "Format", a: "Foaming trigger spray", b: "Trigger spray, no foam" },
-    { feature: "Residue", a: "Slight foamy residue risk", b: "Widely residue-free" },
-    { feature: "Odour", a: "Scented / fragrance-free", b: "Odour-free" },
+    { feature: "Format", a: "Trigger spray, five-minute wait", b: "Trigger spray" },
+    { feature: "Residue", a: "Blot well to avoid residue", b: "Widely residue-free" },
+    { feature: "Odour", a: "Contains fragrance", b: "Odour-free" },
     { feature: "Old stains", a: "Needs repeats", b: "Handles prolonged spots" },
     { feature: "Price", a: "Everyday", b: "Still affordable" },
   ],
   differences: [
-    P("At the heart is residue: Folex's water-based formula is famous among pros for lifting without leaving the sticky film that re-attracts dirt a week later. Resolve foams aggressively at fresh stains — fast and effective at the early attack, but with a heavier hand that needs the full dwell time."),
+    P("At the heart is residue: Folex's water-based formula is famous among pros for lifting without leaving the sticky film that re-attracts dirt a week later. Resolve is fast and effective as an early attack on fresh stains, but it needs the full five-minute wait and a thorough blot."),
   ],
   performance: [
-    P("On a caught-it-early stain, Resolve is arguably the more satisfying product — you can watch it work, and the foam reads as action. On an older or mystery stain, Folex's patient, odour-free lifting wins more owners over the long haul, with less re-soiling risk."),
+    P("On a caught-it-early stain, Resolve is the easier product: it's in every supermarket and the routine is simple. On an older or mystery stain, Folex's patient, odour-free lifting wins more owners over the long haul, with less re-soiling risk."),
   ],
   maintenance: [
     P("Both are spot treatments, not carpet cleaners — the deep clean stays with an extractor. The maintenance difference is in behaviour: Resolve rewards speed, Folex rewards patience, and neither replaces the annual hot-water extraction."),
@@ -1229,14 +1229,14 @@ export const comparisons: Comparison[] = [
     P("Choose Resolve for the active household that spills and responds immediately — a quick spray between the wash cycle keeps the carpet presentable. Choose Folex when craftsmanship matters: old stains, sensitive noses, wool carpets, and the desire to clean once and not revisit."),
   ],
   winnerByCategory: [
-    { category: "Fresh, everyday spills", winner: "a", note: "Foam attack reads as action." },
+    { category: "Fresh, everyday spills", winner: "a", note: "Cheap, simple and on every shelf." },
     { category: "Old, set-in stains", winner: "b", note: "Patience, no residue." },
     { category: "Odour-free preference", winner: "b", note: "Truly odour-free." },
     { category: "Price", winner: "tie", note: "Both affordable." },
     { category: "Wools and delicates", winner: "b", note: "Water-based is gentler." },
   ],
   verdict: [
-    P("The honest answer is a two-bottle household: Resolve for the fast fresh-spill routine, Folex for the old and mystery stains where patience and no residue matter. If you want a single universal spotter, Folex's versatility wins most arguments — but for households that spill and react, Resolve's foam is the satisfying everyday default."),
+    P("The honest answer is a two-bottle household: Resolve for the fast fresh-spill routine, Folex for the old and mystery stains where patience and no residue matter. If you want a single universal spotter, Folex's versatility wins most arguments — but for households that spill and react, Resolve is the easy everyday default."),
   ],
   faqs: [
     { q: "Which is better for pet stains?", a: "Both are general spotters; for urine specifically an enzyme product like Nature's Miracle or Rocco & Roxie breaks down the source better than either." },
@@ -1458,7 +1458,7 @@ export const comparisons: Comparison[] = [
     { feature: "Temperature trick", a: "None", b: "Hot = soft, cold = firm" },
     { feature: "Disposable", a: "Erases itself down", b: "Rinse and reuse" },
   ],
-  differences: [P("The Magic Eraser is a mild abrasive block that erases flat marks off walls, doors, shoes and pans — it wears down as it works and is thrown away. The Scrub Daddy is a hard-wearing sponge whose firm textures scratch off pile-on grime and change stiffness with water temperature — firm in cold for scrubbing, soft in hot for gentler work.")],
+  differences: [P("The Magic Eraser is a mild abrasive block that erases flat marks off walls, doors and shoes — it wears down as it works and is thrown away. The Scrub Daddy is a hard-wearing sponge whose firm textures scratch off pile-on grime and change stiffness with water temperature — firm in cold for scrubbing, soft in hot for gentler work.")],
   performance: [P("On flat scuffs and crayon, the Magic Eraser wins hands down — that is its whole job. On baked-on food in pans or grime in corners, the Scrub Daddy's texture and grip wins, and it outlasts any eraser as a reusable chores sponge. Both beat plain water alone; they are for different messes.")],
   maintenance: [P("The Magic Eraser is one-way — it wears, you replace it (dropping to a nub or washing the block once keeps a few extra passes going, but it is effectively disposable). The Scrub Daddy rinses clean after each pass, hangs to dry, and keeps working for months. Lower long-run cost lands with the sponge.")],
   useCases: [P("Keep a Magic Eraser (or two) where scuffs and marks happen — walls, kick baseboards, kids' rooms, sneakers. Keep a Scrub Daddy at the sink for cookware and baked-on residue. They belong in the same cupboard without competing.")],

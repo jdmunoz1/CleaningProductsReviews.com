@@ -33,7 +33,7 @@
     {
       productSlug: "resolve-carpet-spot",
       tag: "Best everyday fresh-stain spray",
-      blurb: [P("Resolve is the household's fast-attack foam: spray the fresh coffee or food spill, wait the dwell time, blot — and the mark lifts before it ever becomes a stain. The satisfying everyday default.")],
+      blurb: [P("Resolve is the household's first move on a fresh spill: spray the coffee or food mark, wait five minutes, blot with a damp colorfast cloth. Cheap, everywhere, and enough for most fresh stains.")],
       pros: ["Lifts fresh stains", "Foaming action", "Upholstery too", "Everyday price"],
       cons: ["Dwell time matters", "Old stains need more"],
     },
@@ -64,7 +64,7 @@
     {
       productSlug: "dawn-powerwash",
       tag: "Best everyday degreaser",
-      blurb: [P("Dawn Powerwash is the fastest grease-killer on a dish or sink — spray, let sit, wipe. It's become the standard kitchen stabiliser for good reason: convenience with certified food-surface safety.")],
+      blurb: [P("Dawn Powerwash is the fastest route through greasy dishes without filling a sink: spray, wipe or scrub, then rinse. Keep it off copper, cast iron seasoning and painted or coated finishes.")],
       pros: ["Spray-and-wipe convenience", "Cuts grease well", "Food-contact safe", "Pleasant machine-safe scent"],
       cons: ["Per-use cost above dish soap", "Not for baked-on oven carbon"],
     },

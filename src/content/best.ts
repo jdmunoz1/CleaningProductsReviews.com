@@ -480,7 +480,7 @@ export const bestLists: BestList[] = [
     {
       productSlug: "ryobi-pressure-washer",
       tag: "Best quiet & easy",
-      blurb: [P("Ryobi's 3x QUIET adds an onboard detergent tank to a genuinely neighbourhood-friendly electric unit — the foam-and-rinse two-step for cars and patios without the gas-washer roar, at an accessible price.")],
+      blurb: [P("Ryobi's 2300 PSI brushless electric adds an onboard detergent tank, a Turbo nozzle and a 25 ft hose for cars and patios with no engine to maintain. Ryobi lists this model as discontinued, so check stock.")],
       pros: ["Quiet operation", "Onboard foam tank", "Electric simplicity", "Good price"],
       cons: ["Less force than gas", "Heavy masonry needs patience"],
     },
@@ -532,7 +532,7 @@ export const bestLists: BestList[] = [
     {
       productSlug: "resolve-carpet-spot",
       tag: "Best everyday fresh-stain spray",
-      blurb: [P("Resolve is the household's fast-attack foam: spray the fresh coffee or food spill, wait the dwell time, blot — and the mark lifts before it ever becomes a stain. The satisfying everyday default.")],
+      blurb: [P("Resolve is the household's first move on a fresh spill: spray the coffee or food mark, wait five minutes, blot with a damp colorfast cloth. Cheap, everywhere, and enough for most fresh stains.")],
       pros: ["Lifts fresh stains", "Foaming action", "Upholstery too", "Everyday price"],
       cons: ["Dwell time matters", "Old stains need more"],
     },
@@ -563,7 +563,7 @@ export const bestLists: BestList[] = [
     {
       productSlug: "dawn-powerwash",
       tag: "Best everyday degreaser",
-      blurb: [P("Dawn Powerwash is the fastest grease-killer on a dish or sink — spray, let sit, wipe. It's become the standard kitchen stabiliser for good reason: convenience with certified food-surface safety.")],
+      blurb: [P("Dawn Powerwash is the fastest route through greasy dishes without filling a sink: spray, wipe or scrub, then rinse. Keep it off copper, cast iron seasoning and painted or coated finishes.")],
       pros: ["Spray-and-wipe convenience", "Cuts grease well", "Food-contact safe", "Pleasant machine-safe scent"],
       cons: ["Per-use cost above dish soap", "Not for baked-on oven carbon"],
     },

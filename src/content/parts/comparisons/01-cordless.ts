@@ -22,7 +22,7 @@
   ],
   performance: [
     P("On hard floors the V15's laser reveals dust the eye misses and the HEPA seal means the captured dust stays captured. The Stratos's self-cleaning roll keeps pet-hair work simple, and its main floor-head is lighter on cable and task between room changes."),
-    P("Battery shapes the experience: the V15 ships with two batteries; the Stratos is quieter and easier to store."),
+    P("Battery shapes the experience: check whether your V15 bundle includes a second click-in battery, while the Stratos's MultiFLEX wand folds so it stores in less space."),
   ],
   maintenance: [
     P("The V15's HEPA and filters need periodic washing; the Stratos's self-cleaning roll reduces the most-annoying week-by-week task for pet homes."),

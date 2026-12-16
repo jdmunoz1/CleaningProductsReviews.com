@@ -17,7 +17,7 @@
     { feature: "Temperature trick", a: "None", b: "Hot = soft, cold = firm" },
     { feature: "Disposable", a: "Erases itself down", b: "Rinse and reuse" },
   ],
-  differences: [P("The Magic Eraser is a mild abrasive block that erases flat marks off walls, doors, shoes and pans — it wears down as it works and is thrown away. The Scrub Daddy is a hard-wearing sponge whose firm textures scratch off pile-on grime and change stiffness with water temperature — firm in cold for scrubbing, soft in hot for gentler work.")],
+  differences: [P("The Magic Eraser is a mild abrasive block that erases flat marks off walls, doors and shoes — it wears down as it works and is thrown away. The Scrub Daddy is a hard-wearing sponge whose firm textures scratch off pile-on grime and change stiffness with water temperature — firm in cold for scrubbing, soft in hot for gentler work.")],
   performance: [P("On flat scuffs and crayon, the Magic Eraser wins hands down — that is its whole job. On baked-on food in pans or grime in corners, the Scrub Daddy's texture and grip wins, and it outlasts any eraser as a reusable chores sponge. Both beat plain water alone; they are for different messes.")],
   maintenance: [P("The Magic Eraser is one-way — it wears, you replace it (dropping to a nub or washing the block once keeps a few extra passes going, but it is effectively disposable). The Scrub Daddy rinses clean after each pass, hangs to dry, and keeps working for months. Lower long-run cost lands with the sponge.")],
   useCases: [P("Keep a Magic Eraser (or two) where scuffs and marks happen — walls, kick baseboards, kids' rooms, sneakers. Keep a Scrub Daddy at the sink for cookware and baked-on residue. They belong in the same cupboard without competing.")],

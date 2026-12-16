@@ -162,7 +162,7 @@
     {
       productSlug: "ryobi-pressure-washer",
       tag: "Best quiet & easy",
-      blurb: [P("Ryobi's 3x QUIET adds an onboard detergent tank to a genuinely neighbourhood-friendly electric unit — the foam-and-rinse two-step for cars and patios without the gas-washer roar, at an accessible price.")],
+      blurb: [P("Ryobi's 2300 PSI brushless electric adds an onboard detergent tank, a Turbo nozzle and a 25 ft hose for cars and patios with no engine to maintain. Ryobi lists this model as discontinued, so check stock.")],
       pros: ["Quiet operation", "Onboard foam tank", "Electric simplicity", "Good price"],
       cons: ["Less force than gas", "Heavy masonry needs patience"],
     },
