@@ -1,8 +1,8 @@
 {
   slug: "how-to-use-cleaning-concentrates",
   title: "How to Use Cleaning Concentrates and Refill Systems",
-  description: "Tablets, cartridges and dilution — the honest method for cutting plastic while keeping surfaces properly clean.",
-  metaDescription: "How to use cleaning concentrates — tablet, cartridge and dilution systems for cutting plastic while surfaces stay clean.",
+  description: "Tablets, small concentrates and dilution — the honest method for cutting plastic while keeping surfaces properly clean.",
+  metaDescription: "How to use cleaning concentrates — tablet, small-concentrate and dilution systems for cutting plastic while surfaces stay clean.",
   category: "concentrates-and-refill-systems",
   intro: [
     P("Concentrates deliver their saving only if you use them right — the whole plastic-per-spray advantage depends on the bottle staying reusable and the dilution staying honest. Here's the method that makes the format work day to day."),
@@ -12,7 +12,7 @@
     P("The reusable bottle is the entire economics. Keep it, clean it between refills, and resist the temptation to treat it as disposable. With tablets you add water to a mark and drop in the tab; with cartridges you click into the matching bottle. Either way, don't mix systems or resell kit — dilution is calibrated to the bottle."),
     { type: "callout", tone: "tip", title: "The bottle is the point", text: "A reusable bottle that gets binned is a wasteful trophy. The plastic saving arrives with the second, tenth, fiftieth refill." },
     { type: "h2", text: "Match the format to the habit" },
-    P("Choose the delivery you'll actually keep: tablets for on-demand mixing (Blueland-style), cartridges for a subscription you already run (Grove-style), or bulk dilution for big-area cleaners like Biokleen and Branch Basics. The best system is the one that survives the first month."),
+    P("Choose the delivery you'll actually keep: tablets for on-demand mixing (Blueland-style), small concentrates for a subscription you already run (Grove-style), or bulk dilution for big-area cleaners like Biokleen and Branch Basics. The best system is the one that survives the first month."),
     { type: "product", slug: "blueland-multi-surface" },
     { type: "product", slug: "grove-multi-surface-refill" },
     { type: "h2", text: "Keep the honest scope in mind" },

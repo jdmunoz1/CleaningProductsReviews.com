@@ -145,14 +145,14 @@
 },
 {
   slug: "blueland-dish-tablets",
-  standfirst: "Plastic-free dishwasher tablets with a reusable steel sleeve — Blueland makes machine-cleaning low-waste.",
+  standfirst: "Plastic-free dishwasher tablets in a reusable tin, refilled from compostable paper pouches.",
   overview: [
-    P("Blueland Dish Tablets trade the plastic tub for a dry tablet and a reusable steel sleeve. One tablet per load, no liquid waste, no harsh dyes — it's the plastic-free answer for automatic dishwashers that still cleans properly."),
+    P("Blueland Dish Tablets trade the plastic tub for a dry tablet and a reusable metal tin. One tablet per load, with a rinse aid built in and no dyes or chlorine — it's the plastic-free answer for automatic dishwashers that still cleans properly."),
     P("This assessment is research-based from manufacturer information and owner feedback; our team has not lab-tested this product."),
   ],
   whoFor: [P("Low-waste households that want a genuinely plastic-free dishwashing habit, minimalist pantries, and anyone who dislikes per-box tub waste.")],
   keyFeatures: [UL([
-    "Plastic-free tablets with a reusable steel sleeve",
+    "Plastic-free tablets kept in a reusable tin",
     "Drop one tablet in the dispenser per load",
     "Plant-based formula with no harsh dyes",
     "Small, dry tablets — no liquid detergent waste",
@@ -160,7 +160,7 @@
     "Subscription refills keep the piped plastic down",
   ])],
   strengths: [P("The plastic-free design goes further than 'recyclable' — the tablet is dry, the sleeve reuses, the refill ships small."), P("Formula holds up on everyday dish loads, so the low-waste habit doesn't cost you dishes.")],
-  weaknesses: [P("Heavy-duty baked-on loads may need a pre-rinse or a stronger mainstream pod occasionally."), P("You commit to the little steel sleeve; misplacing it pauses the routine.")],
+  weaknesses: [P("Heavy-duty baked-on loads may need a pre-rinse or a stronger mainstream pod occasionally."), P("Refills come in compostable paper, so you need the tin or another dry container to keep tablets in.")],
   value: [P("Mail-order refill subscription is priced competitively with quality pods and visibly lighter on waste per load.")],
   pros: ["Actually plastic-free", "Dry tablet = no waste", "Plant-based formula", "Minimal packaging"],
   cons: ["Sleeve to keep track of", "Heavy loads may need help"],
@@ -168,7 +168,7 @@
   faqs: [
     { q: "Does Blueland's tablet replace liquid dish soap as well?", a: "No — these are for automatic dishwashers. Hand dishwashing needs a liquid bar/liquid, from Ecover or Blueland's own line." },
     { q: "Are the tablets strong enough for greasy pans?", a: "Yes for typical loads; excessively baked-on pans may need a pre-rinse or heavy cycle." },
-    { q: "How do refills work?", a: "You buy refill envelopes that slide into the steel sleeve — plastic-free ordering and the same tablet per load." },
+    { q: "How do refills work?", a: "Refills arrive in industrially compostable paper pouches that you empty into the tin. One tablet goes in the dispenser per load." },
   ],
   verdict: [P("The most uncompromising plastic-free route to clean dishes — a real tablet for the machine, minus the plastic tub.")],
 }

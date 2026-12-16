@@ -39,7 +39,7 @@
     { type: "h2", text: "Handle the sink with a plant-based dish liquid" },
     P("For hand-washed dishes, a plant-based dish soap (Ecover or Grove Collaborative) cuts grease with a mild scent. That's the simplest daily eco win — the same squirt-and-scrub, gentler chemistry and no harsh perfume competing with food."),
     { type: "h2", text: "Handle the machine with pods or tablets" },
-    P("For the dishwasher, low-plastic pods (Dropps) behave exactly like conventional pods, while plastic-free tablets (Blueland) drop into a reusable steel sleeve. Both clean far ahead of bottled gel on packaging — choose pods for familiarity or tablets for maximum plastic-free purity."),
+    P("For the dishwasher, low-plastic pods (Dropps) behave exactly like conventional pods, while plastic-free tablets (Blueland) live in a reusable tin. Both clean far ahead of bottled gel on packaging — choose pods for familiarity or tablets for maximum plastic-free purity."),
     { type: "h2", text: "Compare on cost per load, not bottle price" },
     P("The headline price of a pod box or refill pack tells you little. Divide by the number of loads to get the real number, and you'll find the eco options are usually competitive with mainstream detergent — sometimes cheaper over a subscription."),
     { type: "h2", text: "Commit to a refill habit — or don't" },

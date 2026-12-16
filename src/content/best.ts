@@ -1247,7 +1247,7 @@ export const bestLists: BestList[] = [
     {
       productSlug: "blueland-dish-tablets",
       tag: "Best plastic-free tablet system",
-      blurb: [P("Blueland Dish Tablets go further than low-plastic: genuinely plastic-free dry tablets with a reusable steel sleeve and minimal packaging. It's the uncompromising pick for households that want the cleanest dish routine with the least waste.")],
+      blurb: [P("Blueland Dish Tablets go further than low-plastic: plastic-free dry tablets kept in a reusable tin, with refills in compostable paper. It's the uncompromising pick for households that want the cleanest dish routine with the least waste.")],
       pros: ["Actually plastic-free", "Dry tablet, no waste", "Minimal packaging", "Works well"],
       cons: ["Sleeve to track", "Heavy loads need help"],
     },
@@ -1713,19 +1713,19 @@ export const bestLists: BestList[] = [
     {
       productSlug: "grove-multi-surface-refill",
       tag: "Best subscription refill",
-      blurb: [P("Grove Collaborative's cartridge system slips cleaner refills into a household that already subscribes — plant-powered concentrate for its reusable bottle, delivered low-plastic with the groceries.")],
+      blurb: [P("Grove Collaborative's glass concentrates slip cleaner refills into a household that already subscribes — plant-powered concentrate for its reusable bottle, delivered low-plastic with the groceries.")],
       pros: ["Reusable bottle", "Plant-powered", "Low plastic delivery", "Whole-home"],
       cons: ["Brand-locked", "Ritual discipline"],
     },
   ],
   buyingGuide: [
     P("The economics only work if the bottle is truly reused — a reusable bottle that gets binned is a wasteful trophy. Keep the bottle, re-order the refill, and the plastic-per-clean math flips in your favour."),
-    P("Choose the format that fits your habit: tablets for households that like to mix on demand, cartridges for subscription shoppers, dilution concentrates for big-area cleaners."),
+    P("Choose the format that fits your habit: tablets for households that like to mix on demand, glass concentrates for subscription shoppers, dilution concentrates for big-area cleaners."),
     P("Remember the honest scope — these are general all-purpose cleaners. Grease and disinfecting still have their specialists."),
   ],
   methodology: [P("We compared concentrate and refill systems on plastic per clean, convenience, and real cleaning ability from manufacturer docs and owner feedback. No lab testing was performed, and no shelf of empty bottles was measured.")],
   faqs: [
-    { q: "Tablets or cartridges?", a: "Tablets (Blueland-style) for on-demand mixing and visible plastic reduction; cartridges (Grove-style) for subscription shoppers who want one re-order rhythm." },
+    { q: "Tablets or liquid concentrates?", a: "Tablets (Blueland-style) for on-demand mixing and the lightest refills; small liquid concentrates (Grove-style) for subscription shoppers who want one re-order rhythm." },
     { q: "Are concentrates strong enough?", a: "Yes for typical household mess — they're general all-purpose cleaners; heavy grease and specialist jobs still deserve their own tools." },
     { q: "Do they really cut plastic?", a: "Yes when the bottle is reused — a small flat refill replaces a full spray bottle each cycle, which is the whole point of the format." },
   ],

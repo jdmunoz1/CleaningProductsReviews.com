@@ -54,24 +54,24 @@
   a: { label: "Dropps Dishwasher Pods", productSlug: "dropps-dishwasher-pods", kind: "low-plastic dishwasher pods" },
   b: { label: "Blueland Dish Tablets", productSlug: "blueland-dish-tablets", kind: "plastic-free dishwasher tablets" },
   intro: [
-    P("Automatic dishwasher detergent had a redesign: instead of a plastic tub of pods, two crisp alternatives arrived — Dropps with minimal-plastic pods and Blueland with truly plastic-free tablets in a reusable steel sleeve. Both clean; the choice is how far you'll go on plastic."),
+    P("Automatic dishwasher detergent had a redesign: instead of a plastic tub of pods, two crisp alternatives arrived — Dropps with minimal-plastic pods and Blueland with truly plastic-free tablets in a reusable tin. Both clean; the choice is how far you'll go on plastic."),
     P("No dishwashers were run in a lab by our team; the comparison is research-based from manufacturer and owner information."),
   ],
   table: [
     { feature: "Format", a: "Low-plastic pod", b: "Plastic-free dry tablet" },
-    { feature: "Packaging", a: "Minimal / plastic-neutral", b: "Reusable steel sleeve" },
+    { feature: "Packaging", a: "Minimal / plastic-neutral", b: "Reusable tin, compostable paper refills" },
     { feature: "Per-load cost", a: "Competitive", b: "Competitive" },
     { feature: "Scent", a: "Options incl. unscented", b: "Low-fragrance formula" },
     { feature: "Fuss", a: "Drop in, as usual", b: "Keep sleeve, slide refills" },
   ],
   differences: [
-    P("Dropps is the minimal-change upgrade: behaves exactly like the conventional pod you already use, just with a smaller plastic story. Blueland is the format leap: a dry tablet and steel sleeve that removes plastic from the detergent equation entirely."),
+    P("Dropps is the minimal-change upgrade: behaves exactly like the conventional pod you already use, just with a smaller plastic story. Blueland is the format leap: a dry tablet and a reusable tin that removes plastic from the detergent equation entirely."),
   ],
   performance: [
     P("Both clean typical loads well. Heavily baked-on pans need a pre-rinse or heavy cycle on either system, no different from conventional pods."),
   ],
   maintenance: [
-    P("Dropps: keep the box and reorder. Blueland: hold onto the steel sleeve — losing it pauses the routine, and refills arrive as slim envelopes."),
+    P("Dropps: keep the box and reorder. Blueland: keep the tin, and refills arrive in compostable paper pouches."),
   ],
   useCases: [
     P("Choose Dropps for the zero-disruption swap with a greenscore. Choose Blueland for the absolute-plastic-free statement minus liquid waste."),

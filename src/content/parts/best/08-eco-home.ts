@@ -64,7 +64,7 @@
     {
       productSlug: "blueland-dish-tablets",
       tag: "Best plastic-free tablet system",
-      blurb: [P("Blueland Dish Tablets go further than low-plastic: genuinely plastic-free dry tablets with a reusable steel sleeve and minimal packaging. It's the uncompromising pick for households that want the cleanest dish routine with the least waste.")],
+      blurb: [P("Blueland Dish Tablets go further than low-plastic: plastic-free dry tablets kept in a reusable tin, with refills in compostable paper. It's the uncompromising pick for households that want the cleanest dish routine with the least waste.")],
       pros: ["Actually plastic-free", "Dry tablet, no waste", "Minimal packaging", "Works well"],
       cons: ["Sleeve to track", "Heavy loads need help"],
     },
