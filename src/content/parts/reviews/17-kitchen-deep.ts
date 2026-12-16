@@ -267,20 +267,20 @@
   {
     slug: "finish-max-in-3-dishwasher-cleaner",
     standfirst:
-      "A machine cleaner from the Finish brand that strips limescale and grease and helps a tired dishwasher wash properly again.",
+      "A bottle cleaner from Finish that targets hidden grease and limescale and helps a tired dishwasher wash properly again.",
     overview: [
-      P("Finish's Dishwasher Cleaner is the machine-care arm of the brand best known for detergent. Its job is overlap with the cleaning habit people skip: removing limescale, grease and the soft films that a dishwasher accumulates, using the machine's own cycle as the cleaning stage. It is a workhorse maintenance product from a name most kitchens already trust."),
+      P("Finish Dual Action Dishwasher Cleaner is the machine-care arm of the brand best known for detergent. It covers the cleaning habit people skip: a bottle with a wax plug that sits upside down on the bottom rack and releases its cleaner during a hot, empty cycle to tackle grease and limescale in the spray arms, filter and pipes. It is a workhorse maintenance product from a name most kitchens already trust."),
       P("Our assessment is research-based. We analyse manufacturer documentation, official specifications and owner feedback, and never fabricate hands-on testing."),
     ],
     whoFor: [
-      P("This is for the household that wants the familiar Finish brand in the machine-care slot, or that only now realises the dishwasher itself needs a monthly clean. It earns its place in hard-water areas and for machines that have started washing with visible residue."),
+      P("This is for the household that wants the familiar Finish brand in the machine-care slot, or that only now realises the dishwasher itself needs a regular clean. It earns its place in hard-water areas and for machines that have started washing with visible residue."),
     ],
     keyFeatures: [
       UL([
-        "Removes limescale, grease and soft films",
-        "Cleans the sump, filters and spray arms",
-        "Leaves the interior fresher after each dose",
-        "Uses the dishwasher's own cycle",
+        "Targets grease and limescale in the spray arms, filter and pipes",
+        "Bottle stands upside down on the bottom rack, cap on",
+        "Runs on the hottest cycle, empty, with no detergent",
+        "Finish suggests a dose every 3 months",
         "Works in any dishwasher brand",
       ]),
     ],
@@ -291,12 +291,12 @@
     ],
     weaknesses: [
       P("Limescale-heavy machines may want repeated doses or a filter clean first; a single pass handles maintenance, not rescue from neglect."),
-      P("Follow the label exactly (empty machine, correct placement) or the active cycle is wasted on a full wash."),
+      P("Follow the label exactly: empty machine, sticker peeled off to expose the wax plug, cap left on, bottle upside down. Get the placement wrong and the cleaner may not release when it should."),
     ],
-    easeOfUse: [P("One unit in the empty dishwasher, run a hot cycle as directed, and the machine does the work. No gloves, no scrubbing.")],
+    easeOfUse: [P("Peel the sticker, stand the bottle upside down on the bottom rack of the empty dishwasher, run the hottest cycle with no detergent, and the machine does the work. No gloves, no scrubbing.")],
     performance: [P("The active formula circulates through the machine's spray path to lift limescale and grease film from the parts a hand can't reasonably reach.")],
     surfaces: [P("Interior surfaces a dishwasher's water reaches — tub, racks, sump, filters and spray arms.")],
-    maintenance: [P("A monthly dose alongside regular filter rinsing is the full recommended routine for a consistently clean machine.")],
+    maintenance: [P("Finish suggests a dose every 3 months, alongside regular filter rinsing.")],
     value: [P("Cheap relative to a service call, and it protects your detergent's effectiveness — the value compounds if the machine was starting to under-wash.")],
     pros: [
       "Trusted Finish brand family",
@@ -310,9 +310,9 @@
     alternatives: ["glisten-dishwasher-cleaner", "affresh-dishwasher-cleaner", "affresh-washer-cleaner"],
     faqs: [
       { q: "Can I use it in any dishwasher brand?", a: "Yes — it is designed to run with the machine's own cycle, regardless of brand, as long as the label's placement is followed." },
-      { q: "How often should I run it?", a: "Once a month is the standard; run more often if you have hard water or see a film on the tub." },
+      { q: "How often should I run it?", a: "Finish suggests every 3 months. A film on the tub or hard water is a sign to check the filter and run it sooner." },
       { q: "Is it the same as detergent?", a: "No — detergent cleans the load; this cleans the machine. Running both is the point of the maintenance routine." },
     ],
-    verdict: [P("A reliable, familiar-brand machine cleaner that addresses the film-and-limescale root of most dishwasher disappointments. Monthly maintenance, minimal effort.")],
+    verdict: [P("A reliable, familiar-brand machine cleaner that addresses the film-and-limescale root of most dishwasher disappointments. A few doses a year, minimal effort.")],
     researchNote: "Research-based review from public documentation and owner feedback. No physical lab testing performed by our team.",
   },

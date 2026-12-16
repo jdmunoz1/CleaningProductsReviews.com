@@ -71,7 +71,7 @@
     {
       productSlug: "finish-max-in-3-dishwasher-cleaner",
       tag: "Best familiar-brand value",
-      blurb: [P("The machine-cleaner from the dish-care brand most kitchens already trust — same monthly tablet logic, similar efficacy, and it sits on the same shelf as your Finish detergent for one easy routine.")],
+      blurb: [P("The machine cleaner from the dish-care brand most kitchens already stock. It's a bottle rather than a tablet: it stands upside down on the bottom rack during a hot, empty cycle, and Finish suggests using it every 3 months.")],
       pros: ["Trusted Finish family", "Strips limescale, grease and film", "Works in any dishwasher brand"],
       cons: ["Neglected machines may need two doses", "Label must be followed exactly"],
     },

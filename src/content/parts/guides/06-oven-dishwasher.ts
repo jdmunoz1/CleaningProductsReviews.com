@@ -69,7 +69,7 @@
     { type: "h2", text: "Empty and rinse the filter" },
     P("Most dishwashers have a filter at the bottom that traps food. Rinse it under the tap when it collects debris — this is the physical step a tablet can't replace, and it alone fixes many smell and performance issues."),
     { type: "h2", text: "Run a monthly cleaner tablet" },
-    P("A dishwasher cleaner (like Glisten, Affresh or Finish) dissolves during a hot, empty cycle to strip the grease film, limescale and odour-causing residue you can't reach. One tablet a month is the standard maintenance dose — run the machine empty so the chemistry doesn't fight a load of dishes."),
+    P("A dishwasher cleaner (like Glisten, Affresh or Finish) dissolves during a hot, empty cycle to strip the grease film, limescale and odour-causing residue you can't reach. How often depends on the product: tablet cleaners are usually monthly, while Finish's bottle cleaner is every 3 months. Either way, run the machine empty so the cleaner doesn't fight a load of dishes."),
     { type: "h2", text: "Wipe the door seal and gasket" },
     P("The rubber gasket holds moisture and quick odours. Wipe it dry from time to time and keep it free of visible food debris; this complements the deep-clean tablet."),
     { type: "h2", text: "Hard-water areas, more often" },

@@ -12,8 +12,8 @@
     {
       productSlug: "swiffer-duster",
       tag: "Best overall", 
-      blurb: [P("The extendable static duster that reaches fans, blinds and shelving, traps dust on contact, and swivels along surfaces — the default above-floor duster for good reason.")],
-      pros: ["Static traps", "Extendable reach", "Swivel head", "Quick deploy"],
+      blurb: [P("The extendable duster that reaches fans, blinds and shelving, holds dust in its fibres and swivels along surfaces. The default above-floor duster for good reason.")],
+      pros: ["Fibres hold dust", "Extendable reach", "Swivel head", "Quick deploy"],
       cons: ["Refill heads", "Dry dust only"],
     },
   ],

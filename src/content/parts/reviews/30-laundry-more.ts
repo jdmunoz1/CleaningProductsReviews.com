@@ -39,7 +39,7 @@
   keyFeatures: [UL([
     "Baking-soda formula keeps clothes fresh",
     "Fights tough stains at a value price",
-    "HE-safe liquid detergent",
+    "Low-sudsing, for standard and HE washers",
     "Pleasant Clean Burst scent",
     "Long-running thrifty-family favourite",
     "A value alternative to the premium jugs",

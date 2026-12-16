@@ -41,6 +41,7 @@
     "Slim head reaches under low furniture",
     "Scented and unscented refills",
     "Ready in seconds, no bucket or water",
+    "Not for carpet, unfinished wood or unsealed tile",
   ])],
   strengths: [P("Instant usability is the product — you can sweep once a day without the ceremony of a vacuum, and pet-hair pickup on hard floors is genuinely excellent.")],
   weaknesses: [P("Disposable cloths are ongoing consumable spend, and it doesn't beat a vacuum for deep dust or ground-in dirt.")],

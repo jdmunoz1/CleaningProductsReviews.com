@@ -233,9 +233,9 @@ export const bestLists: BestList[] = [
     {
       productSlug: "shopvac-5-gallon",
       tag: "Best all-round tank",
-      blurb: [P("The classic 5-gallon Shop-Vac is the utilitarian standard: strong enough for water and sawdust, blower function included, and priced so it's an easy garage addition. It's not pretty, but it's the tool that never lets you down.")],
-      pros: ["Picks up wet and dry", "Detachable blower", "Good capacity for the price", "Accessory storage onboard"],
-      cons: ["Corded only", "Noisy", "Cart-grade mobility"],
+      blurb: [P("The Shop-Vac 5 Gallon 2.5 Peak HP is the easy garage addition: small enough to store anywhere, with a foam sleeve for spills, two reusable dry filters and a rear blower port in the box. Its narrow hose suits cars and small messes more than piles of chips.")],
+      pros: ["Picks up wet and dry", "Rear blower port", "Foam sleeve and dry filters included", "Small and easy to store"],
+      cons: ["Corded only", "Noisy", "Narrow hose clogs on bulky debris"],
     },
     {
       productSlug: "ryobi-18v-wetdry",
@@ -246,10 +246,10 @@ export const bestLists: BestList[] = [
     },
     {
       productSlug: "ridgid-5-gal-wetdry",
-      tag: "Best pro-grade value",
-      blurb: [P("Ridgid's 5-gallon tank is the garage workhorse — wet and dry pickup, wire-reinforced hose that holds shape, and an accessory-ready ring that turns one motor into a full workshop toolkit, at a home-garage price.")],
-      pros: ["Wet and dry pickup", "Reinforced hose", "Accessory ring", "Budget price"],
-      cons: ["Shop focus only", "5-gal capacity"],
+      tag: "Best for garage debris",
+      blurb: [P("The RIDGID 6 Gallon NXT steps up to a 1-7/8 inch locking hose that takes sawdust and gravel without clogging, a 3.5 peak HP rating, a 10 ft cord and accessory storage on its caster feet. Buy the VF7000 wet filter if you'll vacuum water.")],
+      pros: ["Wide locking hose", "Onboard accessory storage", "10 ft cord", "Blower port"],
+      cons: ["Wet filter sold separately", "6 gal is drum volume, not capacity"],
     },
   ],
   buyingGuide: [
@@ -930,7 +930,7 @@ export const bestLists: BestList[] = [
     {
       productSlug: "finish-max-in-3-dishwasher-cleaner",
       tag: "Best familiar-brand value",
-      blurb: [P("The machine-cleaner from the dish-care brand most kitchens already trust — same monthly tablet logic, similar efficacy, and it sits on the same shelf as your Finish detergent for one easy routine.")],
+      blurb: [P("The machine cleaner from the dish-care brand most kitchens already stock. It's a bottle rather than a tablet: it stands upside down on the bottom rack during a hot, empty cycle, and Finish suggests using it every 3 months.")],
       pros: ["Trusted Finish family", "Strips limescale, grease and film", "Works in any dishwasher brand"],
       cons: ["Neglected machines may need two doses", "Label must be followed exactly"],
     },
@@ -1592,8 +1592,8 @@ export const bestLists: BestList[] = [
     {
       productSlug: "swiffer-duster",
       tag: "Best overall", 
-      blurb: [P("The extendable static duster that reaches fans, blinds and shelving, traps dust on contact, and swivels along surfaces — the default above-floor duster for good reason.")],
-      pros: ["Static traps", "Extendable reach", "Swivel head", "Quick deploy"],
+      blurb: [P("The extendable duster that reaches fans, blinds and shelving, holds dust in its fibres and swivels along surfaces. The default above-floor duster for good reason.")],
+      pros: ["Fibres hold dust", "Extendable reach", "Swivel head", "Quick deploy"],
       cons: ["Refill heads", "Dry dust only"],
     },
   ],
