@@ -91,7 +91,7 @@
       "Switch to the 15 degree or Turbo nozzle to rinse.",
     ]),
     P("Start a foot or two back and test a hidden spot first. A narrow jet up close can etch soft wood, strip paint or force water past window seals."),
-    callout("warning", "Keep the jet off people", "Never point any nozzle at skin, pets or car tires at close range."),
+    callout("warn", "Keep the jet off people", "Never point any nozzle at skin, pets or car tires at close range."),
     { type: "bestlist", slug: "best-pressure-washers" },
     { type: "guide", slug: "how-to-choose-a-pressure-washer" },
   ],

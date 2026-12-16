@@ -77,7 +77,7 @@
       "Swap to the second pad when the first looks grey.",
       "Machine wash pads without fabric softener.",
     ]),
-    callout("warning", "Check your floor first", "Skip steam on unsealed or waxed wood, and check your flooring maker's advice before steaming anything else."),
+    callout("warn", "Check your floor first", "Skip steam on unsealed or waxed wood, and check your flooring maker's advice before steaming anything else."),
     { type: "bestlist", slug: "best-upright-vacuums" },
     { type: "guide", slug: "how-to-clean-vacuum-filters" },
   ],
