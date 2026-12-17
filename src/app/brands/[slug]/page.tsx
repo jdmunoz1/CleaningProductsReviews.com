@@ -8,9 +8,9 @@ import { comparisons } from "@/content/comparisons";
 import { getBrand, getProduct, getReview, urlFor, fullUrl, categoryName, brandIsIndexable } from "@/lib/catalog";
 import { JsonLd } from "@/components/JsonLd";
 import { BlockRenderer } from "@/components/BlockRenderer";
-import { AffiliateButton, ArticleHeader, Breadcrumb, Disclosure, MarkList, SectionRule, Swatch, TitleRows, WorksOn } from "@/components/Label";
+import { AffiliateButton, ArticleHeader, Breadcrumb, Disclosure, Faq, MarkList, SectionRule, Swatch, TitleRows, WorksOn } from "@/components/Label";
 import { site } from "@/content/site";
-import { DEFAULT_OG_IMAGE, breadcrumbSchema, productOgImage, seoDescription, seoTitle } from "@/lib/seo";
+import { DEFAULT_OG_IMAGE, breadcrumbSchema, faqSchema, productOgImage, seoDescription, seoTitle } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -65,6 +65,8 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
     { name: b.name, url: fullUrl("brand", slug) },
   ]);
 
+  const faq = faqSchema(b.faqs ?? []);
+
   const owned = new Set(brandProducts.map((p) => p.slug));
   // Everything below is drawn from the catalog, so each brand page links its real footprint on the site.
   const areas = [...new Set(brandProducts.map((p) => p.category))];
@@ -79,6 +81,7 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
     <article className="mx-auto max-w-4xl px-4 py-10">
       <JsonLd data={schema} />
       <JsonLd data={crumbs} />
+      {faq && <JsonLd data={faq} />}
       <Breadcrumb trail={[{ name: "Home", href: "/" }, { name: "Brands", href: "/brands" }, { name: b.name }]} />
       <ArticleHeader kicker="Brand" title={`${b.name} — Reviews & Guide`} lede={b.short} />
 
@@ -154,6 +157,8 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
           />
         </section>
       )}
+
+      <Faq faqs={b.faqs ?? []} kicker={`About ${b.name}`} />
 
       <Disclosure />
     </article>

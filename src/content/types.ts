@@ -167,6 +167,8 @@ export interface Brand {
    * (usage, safety and surface advice). Makes a single-product brand indexable.
    */
   standalone?: boolean;
+  /** Optional brand-level questions, shown after the product list. */
+  faqs?: Faq[];
   updated: string;
 }
 

@@ -246,5 +246,10 @@
   ],
   products: ["simple-solution-stain-and-odor"],
   standalone: true,
-  updated: "2026-12-15",
+  faqs: [
+    { q: "Can I use Simple Solution on bedding, clothes and soft toys?", a: "Yes. Simple Solution lists carpets, upholstery, bedding, fabric toys and clothing for its Stain & Odor Remover. Test a hidden spot for colourfastness first, and keep it off wool and leather." },
+    { q: "Is there a version for hard floors?", a: "Yes. Simple Solution Hardfloors Stain & Odor Remover is sold for sealed hardwood, stone, marble, vinyl, linoleum, brick, concrete and ceramic tile, so use that one rather than soaking a hard floor with the carpet formula." },
+    { q: "How long does it take to work?", a: "Leave it on for at least 10 minutes, blot, then let the spot air dry, which can take 24 to 48 hours. Judge the smell only once it is fully dry, and treat again if any odour is left." },
+  ],
+  updated: "2026-12-17",
 },

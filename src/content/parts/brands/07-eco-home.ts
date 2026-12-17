@@ -177,5 +177,11 @@
   ],
   products: ["mrs-meyers-multi-surface"],
   standalone: true,
-  updated: "2026-12-15",
+  faqs: [
+    { q: "How do I dilute the Mrs. Meyer's concentrate?", a: "Mrs. Meyer's says to mix 1/4 cup of concentrate with 1 gallon of warm water for everyday messes, or 3/4 cup for bigger ones. For tough spots you can use it neat, leave it a few minutes, then wipe it up." },
+    { q: "Is Mrs. Meyer's cruelty-free?", a: "Yes. Mrs. Meyer's says its multi-surface concentrate is cruelty-free and Leaping Bunny certified." },
+    { q: "Which surfaces can I use the concentrate on?", a: "The brand says all non-porous home surfaces, including floors and counters in kitchens and bathrooms. Keep it off porous surfaces such as unsealed stone or bare wood." },
+    { q: "Is it safe around kids and pets?", a: "Treat it like any other cleaner. The label says to keep it out of reach of children and pets, so plant-based ingredients don't make it something to leave within reach." },
+  ],
+  updated: "2026-12-17",
 },

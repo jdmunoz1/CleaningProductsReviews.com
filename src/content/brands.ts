@@ -1066,7 +1066,12 @@ export const brands: Brand[] = [
   ],
   products: ["simple-solution-stain-and-odor"],
   standalone: true,
-  updated: "2026-12-15",
+  faqs: [
+    { q: "Can I use Simple Solution on bedding, clothes and soft toys?", a: "Yes. Simple Solution lists carpets, upholstery, bedding, fabric toys and clothing for its Stain & Odor Remover. Test a hidden spot for colourfastness first, and keep it off wool and leather." },
+    { q: "Is there a version for hard floors?", a: "Yes. Simple Solution Hardfloors Stain & Odor Remover is sold for sealed hardwood, stone, marble, vinyl, linoleum, brick, concrete and ceramic tile, so use that one rather than soaking a hard floor with the carpet formula." },
+    { q: "How long does it take to work?", a: "Leave it on for at least 10 minutes, blot, then let the spot air dry, which can take 24 to 48 hours. Judge the smell only once it is fully dry, and treat again if any odour is left." },
+  ],
+  updated: "2026-12-17",
 },
 {
   slug: "weiman",
@@ -1403,7 +1408,13 @@ export const brands: Brand[] = [
   ],
   products: ["mrs-meyers-multi-surface"],
   standalone: true,
-  updated: "2026-12-15",
+  faqs: [
+    { q: "How do I dilute the Mrs. Meyer's concentrate?", a: "Mrs. Meyer's says to mix 1/4 cup of concentrate with 1 gallon of warm water for everyday messes, or 3/4 cup for bigger ones. For tough spots you can use it neat, leave it a few minutes, then wipe it up." },
+    { q: "Is Mrs. Meyer's cruelty-free?", a: "Yes. Mrs. Meyer's says its multi-surface concentrate is cruelty-free and Leaping Bunny certified." },
+    { q: "Which surfaces can I use the concentrate on?", a: "The brand says all non-porous home surfaces, including floors and counters in kitchens and bathrooms. Keep it off porous surfaces such as unsealed stone or bare wood." },
+    { q: "Is it safe around kids and pets?", a: "Treat it like any other cleaner. The label says to keep it out of reach of children and pets, so plant-based ingredients don't make it something to leave within reach." },
+  ],
+  updated: "2026-12-17",
 },
 {
   slug: "method",
@@ -1573,7 +1584,7 @@ export const brands: Brand[] = [
   name: "Zep",
   short: "Commercial-strength cleaning chemistry sold for home use, best known here for its acid-based grout cleaner.",
   intro: [
-    P("Zep sells cleaning chemicals to businesses and to households, and its home range brings commercial-style strength to jobs like grout, floors and degreasing. In our coverage, the Zep product that matters most is its Grout Cleaner & Brightener, a concentrated cleaner for stained grout lines on tile floors."),
+    P("Zep sells cleaning chemicals to businesses and to households, and its home range brings commercial-style strength to jobs like grout, floors and degreasing. In our coverage, the Zep product that matters most is its Grout Cleaner & Brightener, a ready-to-use acidic cleaner for stained grout lines on tile floors."),
     P("Strong chemistry is useful but easy to misuse, so this page focuses on where Zep's grout cleaner belongs and where it can do damage. It is research-based, drawn from the manufacturer's product information and owner feedback, not hands-on lab testing."),
   ],
   body: [
@@ -1590,7 +1601,7 @@ export const brands: Brand[] = [
     P("If a glass tile gets splashed, rinse it straight away. Always test a small hidden area first."),
     callout("warn", "Ventilate and never mix", "Open windows or run an extractor fan, wear gloves, and avoid using it if anyone in the home has a respiratory condition, as Zep advises. Never combine an acid cleaner with bleach products, because the mix can release toxic chlorine gas. Rinse the area well before using anything else."),
     H2("How to get the best result"),
-    P("Follow the dilution and contact time on the back label, work on a small section at a time, scrub along the grout line with a stiff narrow brush, then rinse thoroughly with clean water. Once the grout is clean and fully dry, apply a grout sealer. Sealing is what stops the same stains soaking back in within weeks."),
+    P("Use it straight from the bottle and leave it for the 2 to 3 minutes Zep gives, work on a small section at a time, scrub along the grout line with a stiff narrow brush, then rinse thoroughly with clean water. Once the grout is clean and fully dry, apply a grout sealer. Sealing is what stops the same stains soaking back in within weeks."),
     H2("When Zep is the wrong choice"),
     P("For weekly bathroom cleaning, an acid grout cleaner is overkill. A mild cream cleanser or a daily shower spray keeps sealed grout clean with far less risk. If your grout is black with mould rather than grey with grime, choose a product made to treat mould instead."),
     H2("Alternatives worth comparing"),
@@ -1600,7 +1611,13 @@ export const brands: Brand[] = [
   ],
   products: ["zep-grout-cleaner"],
   standalone: true,
-  updated: "2026-12-15",
+  faqs: [
+    { q: "How long do I leave Zep grout cleaner on?", a: "Zep says to apply it to about a 2 ft by 2 ft section, wait 2 to 3 minutes, scrub with a grout brush or toothbrush, then rinse well with clean water. Tough stains may need a second go." },
+    { q: "Is it safe on coloured grout?", a: "Zep says it is safe for both white and tinted grout. Test a hidden area first, because older or cheaply coloured grout can still fade." },
+    { q: "Do I need to dilute it?", a: "No. Zep's directions use it straight from the bottle on the grout lines, so the work is in the contact time and the scrubbing." },
+    { q: "Should I wear gloves?", a: "Yes. Zep recommends chemical-resistant gloves for every step, because it is an acidic cleaner." },
+  ],
+  updated: "2026-12-17",
 },
 {
   slug: "soft-scrub",
@@ -1631,7 +1648,13 @@ export const brands: Brand[] = [
   ],
   products: ["soft-scrub"],
   standalone: true,
-  updated: "2026-12-15",
+  faqs: [
+    { q: "Does Soft Scrub disinfect?", a: "Only Soft Scrub with Bleach is registered with the EPA as a disinfectant. Its label says to clean off visible dirt, apply it full strength and leave it for 3 minutes on hard non-porous surfaces. The other versions are cleaners, not disinfectants." },
+    { q: "Can I use Soft Scrub with Bleach on kitchen counters?", a: "Yes on hard non-porous counters, but the label says it is not approved for food-contact surfaces. Rinse well and keep it off cutting boards and anything food touches directly." },
+    { q: "Can I use it on stainless steel or a glass-top stove?", a: "The bleach version's label lists stainless steel and glass-top stoves among the hard surfaces it can be used on. Rinse or wipe clean afterwards, and test a small area first on any polished finish." },
+    { q: "Do I need gloves?", a: "The bleach version's label says to wear gloves if you have sensitive skin or are cleaning for a long time. It can also irritate eyes, so rinse well if any splashes." },
+  ],
+  updated: "2026-12-17",
 },
 {
   slug: "lysol",
